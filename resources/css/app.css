@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #DB1A21;
+  --color-dark: #1A1A1A;
+}
+
+body {
+  font-family: 'Poppins', 'Noto Sans JP', sans-serif;
+}
+
+.price-range-input {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: 0;
+  background: transparent;
+  pointer-events: none;
+  -webkit-appearance: none;
+          appearance: none;
+}
+
+.price-range-input::-webkit-slider-thumb {
+  pointer-events: auto;
+  -webkit-appearance: none;
+          appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -8px;
+  border-radius: 9999px;
+  border: 2px solid #DB1A21;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.price-range-input::-moz-range-thumb {
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  border: 2px solid #DB1A21;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.price-range-input::-webkit-slider-runnable-track {
+  height: 2px;
+  background: transparent;
+}
+
+.price-range-input::-moz-range-track {
+  height: 2px;
+  background: transparent;
+}
+
+.price-range-input::-moz-range-progress {
+  background: transparent;
+  height: 2px;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.share-icon {
+  display: block;
+  background-color: currentColor;
+  mask: var(--share-icon) center / contain no-repeat;
+  -webkit-mask: var(--share-icon) center / contain no-repeat;
+}
+
+.testimonial-swiper .swiper-slide {
+  width: 407px;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-card {
+  transform: scale(0.9);
+  opacity: 1;
+  transition:
+    transform 1900ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.swiper-slide-active .testimonial-card {
+  transform: scale(1);
+  opacity: 1;
+  transition-duration: 2000ms, 900ms;
+  box-shadow: 0px 16px 32px 0px #db1a2114;
+}
+
+.testimonial-swiper .swiper-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 767px) {
+  .testimonial-card {
+    transform: scale(0.92);
+    opacity: 1;
+    transition:
+      transform 3400ms cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 2200ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .swiper-slide-active .testimonial-card {
+    transform: scale(1);
+    transition-duration: 3400ms, 2200ms;
+  }
+}

@@ -1,0 +1,1099 @@
+{
+    "header": {
+        "supportLead": "Need assistance ?",
+        "supportMessage": "Our customer support is available 24/7 to help you with any questions or concerns.",
+        "greeting": "Hello,",
+        "languageAria": "Select language",
+        "currencyAria": "Select currency",
+        "notifications": "Notifications",
+        "userMenu": {
+            "overview": "Overview",
+            "orders": "Orders",
+            "notifications": "Notifications",
+            "addresses": "Addresses",
+            "accountSettings": "Account Settings",
+            "vendor": "Become a vendor",
+            "logout": "Log out"
+        }
+    },
+    "topCategories": {
+        "title": "Top Category",
+        "emptyState": "No featured categories to show yet.",
+        "actions": {
+            "previous": "Previous categories",
+            "next": "Next categories"
+        },
+        "pagination": "Go to category page {{page}}"
+    },
+    "product": {
+        "addToCart": "Add To Cart",
+        "buyNow": "Buy Now",
+        "selectVariantFirstMessage": "Please select product variation first",
+        "errors": {
+            "variantRequired": "Please select product variation first",
+            "buyNowFailed": "Unable to start checkout. Please try again."
+        }
+    },
+    "productCard": {
+        "addToCompare": "Add to Compare",
+        "addedToCompare": "Added to your Compare"
+    },
+    "cart": {
+        "pageTitle": "Shopping Cart",
+        "pageHeader": "Shopping cart",
+        "modalTitle": "Shopping cart",
+        "closeModal": "Close cart",
+        "noItemsModal": "Your cart is empty.",
+        "noItemsAlt": "Empty cart illustration",
+        "subtotalLabel": "Subtotal:",
+        "taxLabel": "Tax:",
+        "totalLabel": "Total:",
+        "checkout": "Checkout",
+        "goToCart": "Go To Cart",
+        "backToHome": "Back to Home",
+        "removeItem": "Remove item",
+        "productHeader": "Product",
+        "priceColumn": "Price",
+        "quantityColumn": "Quantity",
+        "totalColumn": "Total",
+        "noItems": "No products in your cart.",
+        "cartTotal": "Cart Total",
+        "shippingNote": "(Shipping fee not included)",
+        "continueShopping": "Continue Shopping",
+        "empty": {
+            "title": "Your cart is empty."
+        },
+        "coupon": {
+            "title": "Coupon Code",
+            "placeholder": "Enter coupon code",
+            "apply": "Apply"
+        },
+        "guestCheckout": {
+            "title": "Check Out",
+            "noItems": "Your selected items will appear here.",
+            "signIn": "Sign in to check out",
+            "processing": "Preparing checkout…",
+            "guestCta": "Check out as guest"
+        },
+        "onlyItems": "Only {{count}} items left",
+        "inStock": "In stock",
+        "outOfStock": "Out of stock",
+        "confirmRemove": {
+            "title": "Are you sure you want to delete this item from your cart?",
+            "description": "This item will be removed from your cart. Continue?",
+            "itemTitle": "Are you sure you want to delete this item from your cart?",
+            "itemDescription": "This item will be removed from your cart. Continue?",
+            "itemsTitle": "Are you sure you want to delete these items from your cart?",
+            "itemsDescription": "These items will be removed from your cart. Continue?",
+            "cancel": "Cancel",
+            "delete": "Delete"
+        },
+        "checkoutUnavailable": "Unable to checkout right now.",
+        "outOfStockNotice": "Some items are out of stock. Please remove them to checkout."
+    },
+    "search": {
+        "placeholderWireless": "Search “wireless earbuds”",
+        "placeholderGaming": "Try “gaming laptop deals”",
+        "placeholderSmartHome": "Explore “smart home gadgets”",
+        "noResults": "No result found!",
+        "viewAllResult": "View All result"
+    },
+    "serviceHighlights": {
+        "freeShipping": {
+            "title": "Free Shipping",
+            "description": "Free shipping with discount"
+        },
+        "greatSupport": {
+            "title": "Great Support 24/7",
+            "description": "Instant access to Contact"
+        },
+        "securePayment": {
+            "title": "100% Secure Payment",
+            "description": "We ensure your money is safe"
+        },
+        "moneyBack": {
+            "title": "Money-Back Guarantee",
+            "description": "30 days money-back"
+        }
+    },
+    "compare": {
+        "headTitle": "Compare Products",
+        "title": "Compare",
+        "heading": "Product Comparison",
+        "refresh": "Refresh",
+        "actions": {
+            "remove": "Remove",
+            "delete": "Delete"
+        },
+        "confirmRemove": {
+            "title": "Are you sure you want to remove this item from your compare list?",
+            "description": "This item will be removed from your compare list. Continue?"
+        },
+        "limitReached": "You can compare a maximum of 3 products. Remove an item to continue.",
+        "empty": {
+            "title": "Your compare list is empty.",
+            "subtitle": "Browse products and add them to compare side by side."
+        },
+        "attributes": {
+            "customerFeedback": "Customer feedback",
+            "price": "Price",
+            "brand": "Brand",
+            "seller": "Seller",
+            "stock": "Stock status",
+            "description": "Description",
+            "reviews": "{{count}} reviews"
+        }
+    },
+    "flashSale": {
+        "endingIn": "Ending in",
+        "buyNow": "Buy Now",
+        "status": {
+            "justLaunched": "Just launched",
+            "sold": "Sold {{count}}",
+            "runningOut": "Running out of stock",
+            "outOfStock": "Out of stock"
+        },
+        "modal": {
+            "title": "The flash sale has ended.",
+            "subtitle": "Thank you for joining us!",
+            "backHome": "Back to Home",
+            "closing": "Closing in {{seconds}} seconds..."
+        }
+    },
+    "notificationsPage": {
+        "title": "Notifications",
+        "tabs": {
+            "all": "All",
+            "order": "Order"
+        },
+        "markAllRead": "Mark all as read",
+        "categoryAccount": "Account",
+        "empty": {
+            "title": "No notifications yet.",
+            "subtitle": "You're all caught up for now."
+        },
+        "viewDetails": "View details",
+        "viewAll": "View all"
+    },
+    "navigation": {
+        "allCategories": "All Categories",
+        "home": "Home",
+        "wishlist": "Wishlist",
+        "compare": "Compare",
+        "notifications": "Notifications",
+        "account": "Account",
+        "stores": "Stores",
+        "pages": "Pages",
+        "blog": "Blog",
+        "contact": "Contact Us"
+    },
+    "store": {
+        "followers": "followers",
+        "viewShop": "View Shop"
+    },
+    "home": {
+        "hotDeals": "Hot Deals",
+        "bestSeller": "Best Seller",
+        "topRated": "Top Rated",
+        "shopNow": "Shop now",
+        "clientTestimonials": "Client Testimonials",
+        "latestNews": "Latest News",
+        "viewAll": "View All"
+    },
+    "catalog": {
+        "sortBy": "Sort by:",
+        "resultsFound": "Results Found",
+        "filtersButton": "Filters",
+        "filterAction": "Filter",
+        "clearFilters": "Clear All",
+        "filtersHeading": "Filters",
+        "closeFilters": "Close filters",
+        "applyFilters": "Apply",
+        "sections": {
+            "categories": "All Categories",
+            "price": "Price",
+            "brand": "Brand",
+            "rating": "Rating",
+            "tags": "Tags"
+        },
+        "priceRange": {
+            "min": "Minimum price",
+            "max": "Maximum price"
+        },
+        "priceLabel": "Price:",
+        "noCategories": "No categories available.",
+        "rating": {
+            "filled": "Filled Star",
+            "empty": "Empty Star"
+        },
+        "pagination": {
+            "previous": "Previous page",
+            "next": "Next page"
+        },
+        "activeFilters": {
+            "clearAll": "Clear all",
+            "pricePrefix": "Price",
+            "ratingPrefix": "Rate"
+        },
+        "filters": {
+            "under": "Under",
+            "over": "Over",
+            "brand": "Brand",
+            "keywordPlaceholder": "Search..."
+        },
+        "sortOldest": "Oldest",
+        "sortLatest": "Latest",
+        "sortPriceLowHigh": "Price: low to high",
+        "sortPriceHighLow": "Price: high to low",
+        "sortNameAsc": "Name: A - Z",
+        "sortNameDesc": "Name: Z - A",
+        "sortRatingLowHigh": "Rating: low to high",
+        "sortRatingHighLow": "Rating: high to low",
+        "noProductsFound": "No products found",
+        "noProductsMessage": "No products were found matching your selection.",
+        "searchResults": "Search results \"{{query}}\""
+    },
+    "checkout": {
+        "pageTitle": "Shopping - Checkout",
+        "layoutTitle": "Checkout",
+        "breadcrumb": {
+            "cart": "Shopping Cart"
+        },
+        "sections": {
+            "shippingInfo": "Shipping Information",
+            "shippingOptions": "Shipping Options",
+            "paymentMethod": "Payment Method",
+            "additionalInfo": "Additional Info",
+            "orderSummary": "Order Summary"
+        },
+        "additionalInfo": {
+            "notesLabel": "Order Notes (Optional)",
+            "notesPlaceholder": "Notes about your order, e.g. special notes for delivery",
+            "invoiceQuestion": "Requires company invoice (Please fill in your company information to receive the invoice)?",
+            "notice": "By placing an order, you agree to our Terms of Service and acknowledge that you have read our Privacy Policy. Your payment will be processed securely according to our payment provider's privacy policy."
+        },
+        "forms": {
+            "selectAddress": "Select available addresses:",
+            "addNewAddress": "Add new address...",
+            "defaultLabel": "Default",
+            "loginPrompt": "Already have an account?",
+            "registerWithDetails": "Register an account with above information?",
+            "labels": {
+                "fullName": "Full name",
+                "email": "Email",
+                "phone": "Phone",
+                "country": "Country",
+                "city": "Province/ City",
+                "district": "District",
+                "precinct": "Precinct",
+                "street": "Street block, Street name, Home No.",
+                "address": "Full address"
+            },
+            "placeholders": {
+                "fullName": "Full name",
+                "email": "Email address",
+                "phone": "32 444 5643",
+                "country": "Country",
+                "city": "Province/ City",
+                "district": "District",
+                "precinct": "Precinct",
+                "street": "Street block, Street name, Home No.",
+                "address": "Address"
+            },
+            "countries": {
+                "cambodia": "Cambodia"
+            }
+        },
+        "shippingOptions": {
+            "express": {
+                "title": "Express Delivery",
+                "description": "Deliver within 24 hours"
+            },
+            "fast": {
+                "title": "Fast Delivery",
+                "description": "Deliver within 1–2 days"
+            },
+            "fake": {
+                "title": "Fake Delivery",
+                "description": "Deliver within 3–5 days"
+            }
+        },
+        "payment": {
+            "methods": {
+                "cod": {
+                    "label": "Cash on Delivery (COD)",
+                    "description": "Please pay money directly to the postman. If you choose cash on delivery method (COD)."
+                },
+                "khqr": {
+                    "label": "KHQR",
+                    "description": "Scan to pay with any banking app"
+                },
+                "web": {
+                    "label": "Web Online Payment",
+                    "description": "Redirect to secure payment gateway"
+                },
+                "emoney": {
+                    "label": "eMoney"
+                }
+            },
+            "groups": {
+                "offline": "Offline payment",
+                "online": "Online payment"
+            },
+            "cardNumber": "Card Number",
+            "cardNumberPlaceholder": "1234 5678 9010 0101",
+            "expiryDate": "Expiry Date",
+            "expiryPlaceholder": "05/26",
+            "cvvLabel": "CVV/CVC",
+            "cvvPlaceholder": "CVV/CVC",
+            "cardholderName": "Cardholder Name",
+            "cardholderPlaceholder": "Cardholder name",
+            "saveCard": "Save card for future payments",
+            "addCard": "Add Card"
+        },
+        "coupon": {
+            "title": "Coupon Codes ({{count}})",
+            "toggleLabel": "You have a coupon code?",
+            "placeholder": "Enter Coupon Code",
+            "apply": "Apply",
+            "remove": "Remove",
+            "invalid": "This coupon is invalid or expired!",
+            "emptyMessage": "No coupons available.",
+            "percentageDescription": "Discount {{discount}}% for all orders",
+            "shippingDescription": "Free shipping for orders with a shipping fee less than or equal to ${{threshold}}"
+        },
+        "messages": {
+            "emptyCart": "Your cart is empty. Add products to proceed with checkout.",
+            "completeShippingInfo": "Please complete your shipping information to proceed."
+        },
+        "actions": {
+            "processing": "Processing...",
+            "checkout": "Checkout ({{count}})"
+        },
+        "errors": {
+            "unableToComplete": "Unable to complete checkout. Please try again.",
+            "pleaseEnter": "Please enter {{field}}",
+            "emailInvalid": "Invalid email address format.",
+            "validation": "Please fill in all required fields",
+            "passwordMin": "Password must be at least 8 characters.",
+            "passwordConfirmMismatch": "The password field confirmation does not match.",
+            "emailExists": "Account already exists. Please try another one.",
+            "required": {
+                "fullName": "The full name field is required.",
+                "email": "The email field is required.",
+                "phone": "The phone field is required.",
+                "province": "The province field is required.",
+                "district": "The district field is required.",
+                "commune": "The commune field is required.",
+                "address": "The address field is required.",
+                "password": "The password field is required.",
+                "passwordConfirmation": "The password confirmation field is required."
+            }
+        },
+        "qr": {
+            "title": "Payment with KHQR",
+            "description": "Scan with Bakong App or Mobile Banking app that supports KHQR",
+            "download": "Download QR",
+            "fee": "Free",
+            "unavailable": "QR data is not available. Please try again.",
+            "backToCheckout": "Back to Checkout"
+        },
+        "orderSummary": {
+            "reviews": "({{count}} Reviews)",
+            "itemTax": "Tax (10%):",
+            "subtotal": "Subtotal:",
+            "tax": "Tax:",
+            "coupon": "Coupon code:",
+            "discount": "Discount:",
+            "shipping": "Shipping fee:",
+            "shippingFee": "Shipping fee",
+            "total": "Total",
+            "provider": {
+                "fake": "Fake Delivery",
+                "viettelPost": "Viettel Post"
+            }
+        }
+    },
+    "detailTabs": {
+        "description": "Descriptions",
+        "specification": "Product specification",
+        "reviews": "Customer Feedback",
+        "viewDetails": "View details",
+        "viewLess": "View Less"
+    },
+    "reviews": {
+        "customerReviews": "Customer reviews & ratings",
+        "basedOnReviews": "Based on {{count}} reviews",
+        "filterBy": "Filter by:",
+        "withPictureWithCount": "With picture ({{count}})",
+        "noReviewsFound": "No reviews found",
+        "noReviewsFoundAlt": "No reviews found illustration"
+    },
+    "productDetail": {
+        "relatedProducts": "Related Products",
+        "shareLabel": "Share item:",
+        "share": {
+            "copy": "Copy link"
+        },
+        "brand": "Brand:",
+        "sold": "Sold:",
+        "stock": {
+            "inStock": "In Stock",
+            "outOfStock": "Out of Stock"
+        },
+        "reviewsLabel": "({{count}} reviews)",
+        "fields": {
+            "sku": "SKU:",
+            "category": "Category:",
+            "tag": "Tag:",
+            "brand": "Brand:"
+        }
+    },
+    "orderStatus": {
+        "pageTitle": "Order Status",
+        "layoutTitle": "Order status",
+        "hero": {
+            "alt": "Order placed successfully",
+            "title": "Your order is successfully placed",
+            "subtitle": "Thank you for purchasing our products!"
+        },
+        "errors": {
+            "missingOrder": "Order reference not found.",
+            "loadFailed": "Unable to load your order details."
+        },
+        "loading": "Loading order details...",
+        "customerInfo": {
+            "title": "Customer Information",
+            "fullName": "Full name:",
+            "phone": "Phone:",
+            "email": "Email:",
+            "address": "Shipping address:",
+            "paymentMethodLabel": "Payment method:",
+            "paymentMethod": "Cash on Delivery",
+            "paymentStatusLabel": "Payment status:"
+        },
+        "paymentStatus": {
+            "pending": "Pending"
+        },
+        "paymentProof": {
+            "title": "Payment Proof",
+            "description": "For expedited processing, kindly upload a copy of your payment proof:",
+            "choose": "Choose file",
+            "upload": "Upload",
+            "helpText": "You can upload the following file types: jpg, jpeg, png, pdf and max file size is 2MB."
+        },
+        "buttons": {
+            "continueShopping": "Continue Shopping",
+            "viewOrder": "View Order"
+        },
+        "summary": {
+            "heading": "Order number:",
+            "empty": "No items found for this order.",
+            "reviews": "({{count}} Reviews)",
+            "subtotal": "Subtotal",
+            "tax": "Tax",
+            "discount": "Discount",
+            "shipping": "Shipping fee",
+            "total": "Total"
+        }
+    },
+    "common": {
+        "home": "Home",
+        "all": "All",
+        "and": "and",
+        "viewAll": "View All",
+        "cancel": "Cancel",
+        "arrowLeftAlt": "Arrow left",
+        "store": "Store",
+        "storeDetails": "Store details",
+        "productsList": "Products list",
+        "aboutStore": "About the store",
+        "searchPlaceholder": "Search...",
+        "continueReading": "Continue reading"
+    },
+    "wishlist": {
+        "confirmRemove": {
+            "title": "Are you sure you want to remove this item from your wishlist?",
+            "description": "This item will be removed from your wishlist. Continue?",
+            "itemsTitle": "Are you sure you want to remove all items from your wishlist?",
+            "itemsDescription": "All items will be removed from your wishlist. Continue?"
+        },
+        "empty": {
+            "imageAlt": "Wishlist empty",
+            "title": "Your wishlist is empty",
+            "backHome": "Back to Home"
+        },
+        "modal": {
+            "title": "Wishlist ({{count}})",
+            "closeAria": "Close wishlist",
+            "closeAlt": "Close",
+            "empty": {
+                "title": "Your wishlist is empty",
+                "description": "Tap the heart on any product to save it for later."
+            },
+            "viewProduct": "View product",
+            "viewProductAria": "View {{name}}",
+            "goToWishlist": "Go to wishlist",
+            "continueShopping": "Continue shopping"
+        },
+        "removeLabel": "Remove",
+        "removeAllLabel": "Remove all items",
+        "deleteButton": "Delete",
+        "table": {
+            "product": "PRODUCT",
+            "price": "PRICE",
+            "status": "STATUS",
+            "inStock": "In stock",
+            "outOfStock": "Out of stock",
+            "store": "Store"
+        }
+    },
+    "news": {
+        "emptyState": {
+            "title": "No articles found.",
+            "imageAlt": "No articles found"
+        },
+        "shareLabel": "Share:"
+    },
+    "footer": {
+        "account": {
+            "title": "My Account",
+            "trackOrders": "Track Orders",
+            "shipping": "Shipping",
+            "myAccount": "My Account",
+            "orderHistory": "Order History",
+            "wishlist": "Wishlist",
+            "returns": "Returns"
+        },
+        "info": {
+            "title": "Information",
+            "story": "Our Story",
+            "careers": "Careers",
+            "privacy": "Privacy Policy",
+            "news": "Latest News",
+            "contact": "Contact Us"
+        },
+        "contact": {
+            "description": "Metmall is an online shopping platform offering a wide range of genuine products at competitive prices, fast delivery, and dedicated customer support.",
+            "orLabel": "or"
+        },
+        "download": {
+            "title": "Download App"
+        },
+        "copyright": "Metfone. All Right Reserved. © Copyright 2025"
+    },
+    "newsletter": {
+        "title": "Subscribe to our Newsletter",
+        "description": "Stay updated with our latest products, exclusive offers, and special promotions.",
+        "placeholder": "Your email address",
+        "subcribe-placeholder": "Enter Your Email",
+        "cta": "Subscribe",
+        "modalTitle": "Subscribe to Our Newsletter",
+        "modalDescriptionPrefix": "Subscribe to our newsletter and save ",
+        "modalDescriptionDiscount": "20% money",
+        "modalDescriptionSuffix": " with the exclusive discount code today.",
+        "noShowLabel": "Do not show this window",
+        "imageAlt": "Shopping cart with gifts"
+    },
+    "contactPage": {
+        "title": "Contact us",
+        "description": "Have questions about an order? Reach our team for quick help via phone, email, or the contact form.",
+        "heading": "We're here to help",
+        "subheading": "Have questions about your order? Fill out the form below.",
+        "supportImageAlt": "Support team illustration",
+        "successTitle": "Submission Successful!",
+        "successSubtitle": "Thank you for contacting us. We will respond via email within 24 business hours.",
+        "backHome": "Back to Home",
+        "success": "Message sent successfully.",
+        "fileTooLarge": "Each file must be 5MB or less.",
+        "invalidType": "Only JPG, PNG, WEBP, PDF, DOC, or DOCX files are allowed.",
+        "uploadFailed": "Unable to upload files. Please try again.",
+        "info": {
+            "callUs": "CALL US",
+            "emailSupport": "EMAIL SUPPORT",
+            "social": "SOCIAL",
+            "officeAddress": "OUR OFFICE ADDRESS",
+            "officeAddressText": "Building No. 199, Mao Tse Toung Blvd, (St.245), Sangkat Toul Svay Prey 2, Khan Boeung Keng Kang, Phnom Penh, Kingdom of Cambodia."
+        },
+        "form": {
+            "optional": "(Optional)",
+            "fullName": {
+                "label": "Full Name",
+                "placeholder": "Full Name"
+            },
+            "email": {
+                "label": "Email Address",
+                "placeholder": "Email address"
+            },
+            "subject": {
+                "label": "Subject",
+                "placeholder": "Select a subject"
+            },
+            "subjects": {
+                "orderIssue": "Order issue",
+                "paymentIssue": "Payment issue",
+                "deliveryIssue": "Delivery issue",
+                "refundReturn": "Refund / Return",
+                "productInformation": "Product information",
+                "accountIssue": "Account issue",
+                "other": "Other"
+            },
+            "orderId": {
+                "label": "Order ID (Optional)",
+                "placeholder": "Order ID"
+            },
+            "message": {
+                "label": "Message",
+                "placeholder": "Enter your message here..."
+            },
+            "attachment": {
+                "label": "Attachment",
+                "uploading": "Uploading...",
+                "uploadCta": "Upload images or documents",
+                "hint": "JPG, PNG, WEBP, PDF or DOCX up to 5MB ({{count}} image slots left{{documentSuffix}})",
+                "documentSuffix": ", 1 document slot left"
+            },
+            "submit": "Submit",
+            "submitting": "Submitting..."
+        }
+    },
+    "settings": {
+        "avatarUpdated": "Avatar updated successfully.",
+        "unableUploadAvatar": "Unable to upload avatar.",
+        "profileUpdated": "Profile updated successfully.",
+        "passwordUpdated": "Password updated successfully.",
+        "phoneRequired": "The phone field is required.",
+        "profileInformation": "Profile Information",
+        "accountSettings": "Account Settings",
+        "fullName": "Full name",
+        "dateOfBirth": "Date of birth",
+        "emailAddress": "Email address",
+        "phoneNumber": "Phone number",
+        "sex": "Sex",
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "update": "Update",
+        "changePassword": "Change Password",
+        "currentPassword": "Current password",
+        "password": "Password",
+        "confirmPassword": "Confirm password",
+        "deleteAccount": "Delete Account",
+        "deleteAccountDescription": "Permanently delete your account and all associated data.",
+        "warning": "Warning",
+        "deleteWarning": "This action will permanently delete your account and all associated data and is irreversible. Please be sure before proceeding.",
+        "deleteYourAccount": "Delete your account"
+    },
+    "account": {
+        "navigation": {
+            "overview": "Overview",
+            "orders": "Orders",
+            "notifications": "Notifications",
+            "addresses": "Addresses",
+            "settings": "Account Settings",
+            "language": "Language",
+            "currency": "Currency",
+            "logout": "Logout"
+        },
+        "titles": {
+            "overview": "Account Overview"
+        },
+        "welcomeBack": "Welcome back",
+        "dashboardDescription": "Manage your account, view orders, and update your preferences from your personal dashboard.",
+        "quickActions": {
+            "orders": {
+                "title": "View Orders",
+                "description": "Track your recent orders and order history",
+                "action": "View Orders"
+            },
+            "addresses": {
+                "title": "Manage Addresses",
+                "description": "Update your shipping and billing addresses",
+                "action": "Manage Addresses"
+            },
+            "settings": {
+                "title": "Account Settings",
+                "description": "Edit your profile and account details",
+                "action": "Edit Account"
+            }
+        },
+        "overview": {
+            "uploadingAvatar": "Uploading avatar...",
+            "errors": {
+                "invalidAvatarType": "Only JPEG/PNG/WebP are allowed.",
+                "avatarTooLarge": "Avatar image must be <= 5MB.",
+                "uploadFailed": "Upload failed.",
+                "unableUploadAvatar": "Unable to upload avatar."
+            }
+        },
+        "mobile": {
+            "languageDialogTitle": "Please Select Language",
+            "currencyDialogTitle": "Please Select Currency",
+            "userAvatarAlt": "User avatar"
+        },
+        "orders": {
+            "headTitle": "My Orders",
+            "searchAria": "Search orders",
+            "backToOverviewAria": "Back to account overview",
+            "pagination": {
+                "previous": "Previous",
+                "next": "Next"
+            }
+        },
+        "loadMessage": "Welcome to Metmall!",
+        "login": "Login",
+        "register": "Register"
+    },
+    "addresses": {
+        "title": "Addresses",
+        "pageTitle": "My Addresses",
+        "addNewAddress": "Add New Address",
+        "addNewAction": "Add new address",
+        "updateAddressAction": "Update address",
+        "updateAddressTitle": "Update Address",
+        "addressAdded": "Address added successfully.",
+        "addressUpdated": "Address updated successfully.",
+        "addressDeleted": "Address deleted.",
+        "invalidEmailFormat": "Invalid email address format.",
+        "addressType": "Address Type",
+        "home": "Home",
+        "office": "Office",
+        "setDefault": "Set as default address",
+        "cancel": "Cancel",
+        "add": "Add",
+        "save": "Save",
+        "edit": "Edit",
+        "delete": "Delete",
+        "default": "Default",
+        "deleteConfirmTitle": "Are you sure you want to delete this address?",
+        "deleteConfirmDescription": "This address will be removed permanently. Continue?"
+    },
+    "orderTracking": {
+        "heading": "TRACKING YOUR ORDERS",
+        "label": "Tracking number",
+        "placeholder": "Enter the tracking number",
+        "cta": "TRACK ORDER"
+    },
+    "orderTrackingPage": {
+        "headTitle": "Track Order",
+        "breadcrumb": "Order Tracking",
+        "heroTitle": "ORDER TRACKING",
+        "status": {
+            "heading": "Order status:",
+            "estimatedDelivery": "Estimated Delivery Date:",
+            "estimateMissing": "N/A"
+        },
+        "statuses": {
+            "ordered": "Order placed",
+            "order_placed": "Order placed",
+            "payment_confirmed": "Payment confirmed",
+            "waiting_confirmation": "Waiting for confirmation",
+            "waiting_payment": "Waiting for payment",
+            "packaging": "Packaging",
+            "ready_to_ship": "Ready to ship",
+            "handover": "Handed over to carrier",
+            "handed_over_to_carrier": "Handed over to carrier",
+            "delivering": "Delivering",
+            "delivered": "Delivered",
+            "cancelled": "Canceled"
+        },
+        "steps": {
+            "ordered": "Ordered",
+            "packaging": "Packaging",
+            "delivering": "Delivering",
+            "delivered": "Delivered"
+        },
+        "summary": {
+            "orderFallback": "Order",
+            "productCount_one": "{{count}} Product",
+            "productCount_other": "{{count}} Products",
+            "noProducts": "No products",
+            "viewDetails": "View order details",
+            "orderPlacedIn": "Order placed in {{date}} at {{time}}",
+            "orderDatePending": "Order date pending"
+        },
+        "timeline": {
+            "heading": "Tracking Timeline",
+            "emptyState": "Tracking updates will appear here once the package is handed to the carrier.",
+            "carrierIcon": "Carrier icon",
+            "copyIcon": "Copy"
+        },
+        "noResults": {
+            "heading": "No results found.",
+            "description": "Please check your tracking number and try again."
+        }
+    },
+    "orders": {
+        "search": {
+            "placeholderLong": "Search based on vendor name, order number, or product name"
+        },
+        "statuses": {
+            "waiting_payment": "Waiting for payment",
+            "waiting_confirmation": "Waiting for confirmation",
+            "packaging": "Packaging",
+            "delivering": "Delivering",
+            "completed": "Completed",
+            "cancelled": "Canceled"
+        },
+        "actions": {
+            "payNow": "Pay Now",
+            "cancelOrder": "Cancel Order",
+            "contactSeller": "Contact Seller",
+            "trackOrder": "Track Order",
+            "markAsReceived": "Mark as Received",
+            "returnProducts": "Return Product(s)",
+            "rate": "Rate",
+            "buyAgain": "Buy Again"
+        },
+        "details": {
+            "title": "Order Details",
+            "iconAlt": "Order Details",
+            "copyOrderNumber": "Copy order number",
+            "deliverBy": "Deliver by {{date}}",
+            "backToOrders": "Back to Orders List",
+            "backToOrdersAria": "Back to account orders",
+            "backToOrderList": "Back to Order List",
+            "labels": {
+                "orderInformation": "Order Information",
+                "paymentMethod": "Payment Method",
+                "paymentStatus": "Payment Status",
+                "estimatedDelivery": "Est. Delivery",
+                "shippingInformation": "Shipping Information",
+                "fullName": "Full Name",
+                "phone": "Phone",
+                "address": "Address",
+                "orderNote": "Order Note",
+                "noNotesProvided": "No notes provided.",
+                "subtotal": "Subtotal",
+                "tax": "Tax",
+                "discount": "Discount",
+                "shippingFee": "Shipping fee",
+                "total": "Total",
+                "totalAmount": "Total Amount",
+                "shippingDetails": "Shipping Details",
+                "carrier": "Carrier",
+                "shippingCode": "Shipping Code",
+                "shippingOption": "Shipping Option",
+                "trackOrderLink": "Click here to track your order"
+            },
+            "fallbacks": {
+                "carrier": "Viettel Post",
+                "shippingMethod": "Economy Delivery",
+                "deliveryEstimate": "Deliver within 3–5 days",
+                "trackingUnavailable": "N/A"
+            },
+            "statusLabels": {
+                "ordered": "ORDERED",
+                "packaging": "PACKAGING",
+                "delivering": "DELIVERING",
+                "delivered": "DELIVERED"
+            }
+        },
+        "review": {
+            "title": "Share Your Experience",
+            "pageTitle": "Rate Product",
+            "breadcrumb": "Rate Product",
+            "rateExperience": "Rate your experience",
+            "ratingLabels": {
+                "terrible": "Terrible",
+                "poor": "Poor",
+                "average": "Average",
+                "good": "Good",
+                "excellent": "Excellent"
+            },
+            "selectRating": "Select a rating",
+            "writeReview": "Write your review",
+            "reviewPlaceholder": "Tell us about your experience with this product. What did you love? What could be improved? Be specific and helpful!",
+            "characters": "characters",
+            "addMedia": "Add photos & videos",
+            "photos": "Photos",
+            "video": "Video",
+            "uploadPhotos": "Click to upload photos",
+            "uploadPhotosHint": "PNG, JPG up to 10MB ({{count}} slots left)",
+            "uploadVideo": "Click to upload video",
+            "uploadVideoHint": "MP4 or MOV up to 50MB ({{count}} slot left)",
+            "back": "Back",
+            "backToOrderDetails": "Back to Order Details",
+            "submit": "Submit",
+            "submitting": "Submitting...",
+            "empty": "No products available for review.",
+            "closeAria": "Close review modal",
+            "removePhoto": "Remove photo",
+            "removeVideo": "Remove video",
+            "rateStar": "Rate {{count}} star",
+            "rateStars": "Rate {{count}} stars",
+            "filledStarAlt": "Filled star",
+            "emptyStarAlt": "Empty star",
+            "uploadAlt": "Upload",
+            "uploadVideoAlt": "Upload video",
+            "errors": {
+                "emptyComment": "Please share a comment for each review before submitting.",
+                "submitFailed": "Unable to submit reviews right now.",
+                "uploadImagesFailed": "Unable to upload images",
+                "uploadVideoFailed": "Unable to upload video",
+                "invalidImageType": "Invalid image type",
+                "imageTooLarge": "Image size exceeds 5MB",
+                "videoInvalidType": "Only MP4 or MOV videos are allowed",
+                "videoTooLarge": "Video size exceeds 50MB",
+                "uploadFailed": "Upload failed",
+                "uploadMissingId": "Upload did not return a file id"
+            }
+        },
+        "list": {
+            "viewMore": "View more",
+            "underConstruction": "Under construction",
+            "empty": {
+                "title": "No orders found.",
+                "imageAlt": "No results"
+            }
+        },
+        "paymentMethods": {
+            "cod": "Cash on delivery",
+            "emoney": "E-money",
+            "khqr": "KHQR",
+            "bankTransfer": "Bank transfer",
+            "card": "Card"
+        },
+        "paymentStatuses": {
+            "unpaid": "Unpaid",
+            "refunded": "Refunded",
+            "paymentFailed": "Payment failed",
+            "paid": "Paid",
+            "canceled": "Canceled"
+        },
+        "labels": {
+            "total": "Total"
+        },
+        "messages": {
+            "thankYouRating": "Thank you for rating the product"
+        }
+    },
+    "featuredProducts": {
+        "title": "Featured Products",
+        "viewAll": "View All",
+        "sold": "Sold",
+        "bestDeals": "BEST DEALS",
+        "specialProducts": "Special Products Deal",
+        "specialProductsSubtitle": "of the Day",
+        "shopNow": "Shop now"
+    },
+    "auth": {
+        "signIn": "Sign In",
+        "logIn": "Log In",
+        "signUp": "Sign Up",
+        "email": "Email",
+        "password": "Password",
+        "confirmPasswordLabel": "Confirm password",
+        "rememberMe": "Remember me",
+        "forgetPassword": "Forget Password?",
+        "emailPlaceholder": "Email address",
+        "emailAccountExists": "Invalid email address format.",
+        "passwordPlaceholder": "Password",
+        "confirmPasswordPlaceholder": "Confirm password",
+        "continueWithProvider": "Continue with {{provider}}",
+        "conditions": "Conditions of Use",
+        "privacy": "Privacy Notice",
+        "continueAgreement": "By continuing, you agree to our",
+        "orContinueWith": "Or continue with",
+        "providers": {
+            "facebook": "Facebook",
+            "google": "Google",
+            "twitter": "Twitter",
+            "apple": "Apple"
+        },
+        "login": {
+            "headTitle": "Log in",
+            "title": "Login to your account",
+            "breadcrumb": "Login",
+            "rememberLabel": "Remember me",
+            "forgetPrompt": "Forget Password?",
+            "submitting": "Signing in...",
+            "submit": "Login",
+            "invalidCredentials": "Invalid email or password. Please try again.",
+            "noAccount": "Don’t have account?",
+            "registerNow": "Register now"
+        },
+        "register": {
+            "headTitle": "Register",
+            "title": "Register an account",
+            "breadcrumb": "Register",
+            "fullName": "Full name",
+            "fullNamePlaceholder": "Full name",
+            "phoneOptional": "Phone number (Optional)",
+            "createPasswordPlaceholder": "Password",
+            "registerAs": "Register as",
+            "asCustomer": "I am a customer",
+            "asVendor": "I am a vendor",
+            "shopName": "Shop Name",
+            "shopNamePlaceholder": "Shop Name",
+            "shopUrl": "Shop URL",
+            "shopPhone": "Shop Phone",
+            "shopPhonePlaceholder": "Shop Phone",
+            "agreePolicy": "I agree to the",
+            "termsPrivacy": "Terms and Privacy Policy",
+            "submitting": "Creating account...",
+            "submit": "Register",
+            "alreadyHaveAccount": "Already have account?",
+            "loginCta": "Login"
+        },
+        "forgotPassword": {
+            "headTitle": "Forget Password",
+            "title": "Forget Password",
+            "subtitle": "Lost your password? Please enter your phone number or email address. You will receive a link to create a new password via email.",
+            "breadcrumb": "Sign In",
+            "sendLink": "Send Password Reset Link",
+            "sending": "Sending...",
+            "backToLogin": "Back to login page",
+            "status": {
+                "sent": "We have emailed your password reset link."
+            }
+        },
+        "resetPassword": {
+            "headTitle": "Reset Password",
+            "title": "Reset Password",
+            "subtitle": "Enter your new password below to secure your Metmall account.",
+            "submitting": "Updating...",
+            "submit": "Reset Password"
+        },
+        "confirmPassword": {
+            "headTitle": "Confirm Password",
+            "description": "This is a secure area of the application. Please confirm your password before continuing.",
+            "submit": "Confirm"
+        },
+        "verifyEmail": {
+            "headTitle": "Email Verification",
+            "description": "Thanks for signing up! Before getting started, could you verify your email address by clicking on the link we just emailed to you? If you didn't receive the email, we will gladly send you another.",
+            "resent": "A new verification link has been sent to the email address you provided during registration.",
+            "resend": "Resend Verification Email",
+            "logout": "Log Out"
+        },
+        "accessibility": {
+            "showPassword": "Show password",
+            "hidePassword": "Hide password"
+        }
+    },
+    "stores": {
+        "meta": {
+            "title": "Metmall stores",
+            "description": "Browse the most trusted merchants and flagship brand stores on Metmall."
+        },
+        "list": {
+            "heading": "Stores",
+            "showingLabel": "Showing {{from}}-{{to}} of {{total}} stores",
+            "defaultSellerName": "Metmall Seller",
+            "defaultAddress": "No address provided",
+            "visitStore": "Visit Store",
+            "searchPlaceholder": "Search",
+            "searchAria": "Search",
+            "emptyTitle": "No stores found",
+            "emptyDescription": "Adjust the search keyword or reset filters to discover more Metmall partners.",
+            "clearSearch": "Clear search"
+        },
+        "detail": {
+            "reviewCountLabel": "({{count}} reviews)",
+            "title": "Store details",
+            "productsTab": "Products list",
+            "aboutTab": "About the store"
+        }
+    }
+}

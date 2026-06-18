@@ -1,0 +1,74 @@
+{
+    "header": {
+        "supportLead": "需要協助嗎？",
+        "supportMessage": "我們的客服團隊 24/7 全天候為您解答任何疑問或需求。",
+        "languageAria": "選擇語言",
+        "currencyAria": "選擇貨幣",
+        "notifications": "通知",
+        "userMenu": {
+            "overview": "總覽",
+            "orders": "訂單",
+            "addresses": "地址",
+            "accountSettings": "帳戶設定",
+            "vendor": "成為賣家",
+            "logout": "登出"
+        }
+    },
+    "topCategories": {
+        "title": "熱門分類",
+        "emptyState": "目前尚未有精選分類可顯示。",
+        "actions": {
+            "previous": "上一個分類",
+            "next": "下一個分類"
+        },
+        "pagination": "前往分類頁面 {{page}}"
+    },
+    "product": {
+        "addToCart": "加入購物車"
+    },
+    "navigation": {
+        "allCategories": "所有分類",
+        "home": "首頁",
+        "stores": "商店",
+        "pages": "頁面",
+        "blog": "部落格",
+        "contact": "聯絡我們"
+    },
+        "stores": {
+            "meta": {
+                "title": "Metmall 商店",
+                "description": "在 Metmall 探索最值得信賴的商家與品牌旗艦店。"
+            },
+        "list": {
+            "heading": "商店",
+            "showingLabel": "顯示第 {{from}}-{{to}} 家，共 {{total}} 家商店",
+            "defaultSellerName": "Metmall 商家",
+            "defaultAddress": "沒有提供地址",
+            "visitStore": "前往商店",
+            "searchPlaceholder": "搜尋商店...",
+            "searchAria": "搜尋商店",
+            "emptyTitle": "找不到商店",
+            "emptyDescription": "請調整搜尋關鍵字或重設篩選條件，以發掘更多 Metmall 合作夥伴。",
+            "clearSearch": "清除搜尋"
+        }
+    },
+    "checkout": {
+        "forms": {
+            "registerWithDetails": "使用以上資訊註冊帳戶？"
+        },
+        "errors": {
+            "passwordMin": "密碼至少需 8 個字元。",
+            "passwordConfirmMismatch": "密碼確認不相符。",
+            "emailExists": "Email 已存在，請登入。"
+        }
+    },
+    "contactPage": {
+        "successTitle": "Submission Successful!",
+        "successSubtitle": "Thank you for contacting us. We will respond via email within 24 business hours.",
+        "backHome": "Back to Home",
+        "success": "Message sent successfully.",
+        "fileTooLarge": "Each file must be 5MB or less.",
+        "invalidType": "Only JPG, PNG, WEBP, PDF, DOC, or DOCX files are allowed.",
+        "uploadFailed": "Unable to upload files. Please try again."
+    }
+}

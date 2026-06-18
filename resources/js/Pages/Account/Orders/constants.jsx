@@ -1,0 +1,327 @@
+import iphone13 from "../../../../images/orders/iphone13.png";
+import airport from "../../../../images/orders/airport.png";
+
+export const orderStatusTranslationKeys = {
+    waiting_payment: "orders.statuses.waiting_payment",
+    waiting_confirmation: "orders.statuses.waiting_confirmation",
+    packaging: "orders.statuses.packaging",
+    delivering: "orders.statuses.delivering",
+    completed: "orders.statuses.completed",
+    cancelled: "orders.statuses.cancelled",
+};
+
+export const orderActionTranslationKeys = {
+    "Pay Now": "orders.actions.payNow",
+    "Cancel Order": "orders.actions.cancelOrder",
+    "Contact Seller": "orders.actions.contactSeller",
+    "Track Order": "orders.actions.trackOrder",
+    "Mark as Received": "orders.actions.markAsReceived",
+    "Return Product(s)": "orders.actions.returnProducts",
+    Rate: "orders.actions.rate",
+    "Buy Again": "orders.actions.buyAgain",
+};
+
+export const filterTabs = [
+    {
+        label: "Waiting for payment",
+        value: "waiting_payment",
+        labelKey: orderStatusTranslationKeys.waiting_payment,
+    },
+    {
+        label: "Waiting for confirmation",
+        value: "waiting_confirmation",
+        labelKey: orderStatusTranslationKeys.waiting_confirmation,
+    },
+    {
+        label: "Packaging",
+        value: "packaging",
+        labelKey: orderStatusTranslationKeys.packaging,
+    },
+    {
+        label: "Delivering",
+        value: "delivering",
+        labelKey: orderStatusTranslationKeys.delivering,
+    },
+    {
+        label: "Completed",
+        value: "completed",
+        labelKey: orderStatusTranslationKeys.completed,
+    },
+    {
+        label: "Canceled",
+        value: "cancelled",
+        labelKey: orderStatusTranslationKeys.cancelled,
+    },
+];
+
+export const statusThemes = {
+    completed: {
+        label: "Completed",
+        labelKey: orderStatusTranslationKeys.completed,
+        badgeClass: "bg-[#F6FFED] text-[#389E0D]",
+    },
+    waiting_payment: {
+        label: "Waiting for payment",
+        labelKey: orderStatusTranslationKeys.waiting_payment,
+        badgeClass: "bg-[#FEFFE6] text-[#D4B106]",
+    },
+    waiting_confirmation: {
+        label: "Waiting for confirmation",
+        labelKey: orderStatusTranslationKeys.waiting_confirmation,
+        badgeClass: "bg-[#F0F5FF] text-[#597EF7]",
+    },
+    packaging: {
+        label: "Packaging",
+        labelKey: orderStatusTranslationKeys.packaging,
+        badgeClass: "bg-[#E6FFFB] text-[#08979C]",
+    },
+    preparing: {
+        label: "Preparing order",
+        badgeClass: "bg-sky-50 text-sky-600",
+    },
+    delivering: {
+        label: "Delivering",
+        labelKey: orderStatusTranslationKeys.delivering,
+        badgeClass: "bg-[#FFF7E6] text-[#FA8C16]",
+    },
+    in_delivery: {
+        label: "Delivering",
+        labelKey: orderStatusTranslationKeys.delivering,
+        badgeClass: "bg-[#FFF7E6] text-[#FA8C16]",
+    },
+    cancelled: {
+        label: "Canceled",
+        labelKey: orderStatusTranslationKeys.cancelled,
+        badgeClass: "bg-[#FFF1F0] text-[#CF1322]",
+    },
+};
+
+export const ordersSeed = [
+    {
+        code: "MS-96458771",
+        orderNumber: "#96458771",
+        vendor: "Apple Futurastore",
+        placedAt: "Apr 16, 2025 at 02:36 AM",
+        status: "completed",
+        is_received: false,
+        items: [
+            {
+                id: "iphone-13-red",
+                name: "iPhone 17",
+                variant: "Red | 128GB",
+                quantity: 1,
+                price: 261.3,
+                oldPrice: 308.88,
+                image: iphone13,
+            },
+            {
+                id: "airpods-max-lilac",
+                name: "AirPods Max USB-C port",
+                variant: "Light purple",
+                quantity: 1,
+                price: 270,
+                oldPrice: 305.99,
+                image: airport,
+            },
+        ],
+        payment: "Paid via Visa •••• 5789",
+        delivery: "Express delivery",
+        actions: [
+            { label: "Mark as Received", variant: "done" },
+            { label: "Return Product(s)", variant: "outline" },
+        ],
+    },
+    {
+        code: "MS-96458772",
+        orderNumber: "#96458772",
+        vendor: "Apple Futurastore",
+        placedAt: "Apr 15, 2025 at 09:20 PM",
+        status: "completed",
+        is_received: true,
+        items: [
+            {
+                id: "iphone-13-red",
+                name: "iPhone 17",
+                variant: "Red | 128GB",
+                quantity: 1,
+                price: 261.3,
+                oldPrice: 308.88,
+                image: iphone13,
+            },
+            {
+                id: "airpods-max-lilac",
+                name: "AirPods Max USB-C port",
+                variant: "Light purple",
+                quantity: 1,
+                price: 270,
+                oldPrice: 305.99,
+                image: airport,
+            },
+        ],
+        payment: "Paid via Visa •••• 5789",
+        delivery: "Express delivery",
+        actions: [
+            { label: "Mark as Received", variant: "done" },
+            { label: "Return Product(s)", variant: "outline" },
+        ],
+    },
+    {
+        code: "MS-96458791",
+        orderNumber: "#96458791",
+        vendor: "Pola Technology Store",
+        placedAt: "Apr 16, 2025 at 02:29 AM",
+        status: "waiting_payment",
+        items: [
+            {
+                id: "iphone-13-pro",
+                name: "iPhone 17 Pro Max",
+                variant: "Graphite | 256GB",
+                quantity: 1,
+                price: 556.35,
+                oldPrice: 608.0,
+                image: iphone13,
+            },
+            {
+                id: "airpods-pro",
+                name: "AirPods Pro 2 USB-C",
+                variant: "In stock",
+                quantity: 1,
+                price: 270,
+                oldPrice: 299.99,
+                image: airport,
+            },
+        ],
+        payment: "Unpaid",
+        delivery: "Express delivery",
+        actions: [
+            { label: "Pay Now", variant: "primary" },
+            { label: "Cancel Order", variant: "outlineDanger" },
+        ],
+    },
+    {
+        code: "MS-96458792",
+        orderNumber: "#96458792",
+        vendor: "Pola Technology Store",
+        placedAt: "Apr 16, 2025 at 02:19 AM",
+        status: "waiting_confirmation",
+        items: [
+            {
+                id: "iphone-13-blue",
+                name: "iPhone 17",
+                variant: "Blue | 128GB",
+                quantity: 1,
+                price: 261.3,
+                oldPrice: 308.88,
+                image: iphone13,
+            },
+            {
+                id: "airpods-max-green",
+                name: "AirPods Max USB-C port",
+                variant: "Green",
+                quantity: 1,
+                price: 270,
+                oldPrice: 305.99,
+                image: airport,
+            },
+        ],
+        payment: "Payment verified",
+        delivery: "Preparing confirmation",
+        actions: [
+            { label: "Contact Seller", variant: "outline" },
+            { label: "Cancel Order", variant: "outlineDanger" },
+        ],
+    },
+    {
+        code: "MS-96458793",
+        orderNumber: "#96458793",
+        vendor: "Pola Technology Store",
+        placedAt: "Apr 16, 2025 at 02:09 AM",
+        status: "packaging",
+        items: [
+            {
+                id: "iphone-13-starlight",
+                name: "iPhone 17",
+                variant: "Starlight | 256GB",
+                quantity: 1,
+                price: 291.3,
+                oldPrice: 330.88,
+                image: iphone13,
+            },
+            {
+                id: "airpods-max-silver",
+                name: "AirPods Max USB-C port",
+                variant: "Silver",
+                quantity: 1,
+                price: 270,
+                oldPrice: 305.99,
+                image: airport,
+            },
+        ],
+        payment: "Paid via Mastercard •••• 1123",
+        delivery: "Packaging order",
+        actions: [{ label: "Contact Seller", variant: "outline" }],
+    },
+    {
+        code: "MS-96458794",
+        orderNumber: "#96458794",
+        vendor: "Pola Technology Store",
+        placedAt: "Apr 16, 2025 at 01:59 AM",
+        status: "delivering",
+        items: [
+            {
+                id: "iphone-13-midnight",
+                name: "iPhone 17",
+                variant: "Midnight | 128GB",
+                quantity: 1,
+                price: 261.3,
+                oldPrice: 308.88,
+                image: iphone13,
+            },
+            {
+                id: "airpods-max-spacegray",
+                name: "AirPods Max USB-C port",
+                variant: "Space Gray",
+                quantity: 1,
+                price: 270,
+                oldPrice: 305.99,
+                image: airport,
+            },
+        ],
+        payment: "Paid via VNPAY",
+        delivery: "Estimated delivery Apr 20, 2025",
+        actions: [
+            { label: "Contact Seller", variant: "outline" },
+            { label: "Track Order", variant: "track" },
+        ],
+    },
+    {
+        code: "MS-96458795",
+        orderNumber: "#96458795",
+        vendor: "Pola Technology Store",
+        placedAt: "Apr 16, 2025 at 01:49 AM",
+        status: "cancelled",
+        items: [
+            {
+                id: "iphone-13-product-red",
+                name: "iPhone 17",
+                variant: "Product (RED) | 128GB",
+                quantity: 1,
+                price: 261.3,
+                oldPrice: 308.88,
+                image: iphone13,
+            },
+            {
+                id: "airpods-max-red",
+                name: "AirPods Max USB-C port",
+                variant: "Crimson red",
+                quantity: 1,
+                price: 270,
+                oldPrice: 305.99,
+                image: airport,
+            },
+        ],
+        payment: "Cancelled by customer",
+        delivery: "Refund to original payment method",
+        actions: [{ label: "Buy Again", variant: "outline" }],
+    },
+];

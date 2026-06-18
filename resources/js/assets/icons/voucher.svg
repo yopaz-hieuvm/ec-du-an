@@ -1,0 +1,18 @@
+<svg width="466" height="124" viewBox="0 0 466 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_1010_428)">
+<path d="M125.882 5C125.827 5.32531 125.797 5.65917 125.797 6C125.797 9.31371 128.483 12 131.797 12C135.111 12 137.797 9.31371 137.797 6C137.797 5.65917 137.767 5.32531 137.712 5H448C454.627 5.00001 460 10.3726 460 17V105C460 111.627 454.627 117 448 117H137.712C137.236 114.162 134.77 112 131.797 112C128.824 112 126.358 114.162 125.882 117H6V114.964C7.6961 114.721 9 113.263 9 111.5C9 109.737 7.69617 108.278 6 108.035V104.964C7.6961 104.721 9 103.263 9 101.5C9 99.7368 7.69617 98.2778 6 98.0352V94.9639C7.6961 94.7212 9 93.2632 9 91.5C9 89.7368 7.69617 88.2778 6 88.0352V84.9639C7.6961 84.7212 9 83.2632 9 81.5C9 79.7368 7.69617 78.2778 6 78.0352V74.9639C7.6961 74.7212 9 73.2632 9 71.5C9 69.7368 7.69617 68.2778 6 68.0352V64.9639C7.6961 64.7212 9 63.2632 9 61.5C9 59.7368 7.69617 58.2778 6 58.0352V54.9639C7.6961 54.7212 9 53.2632 9 51.5C9 49.7368 7.69617 48.2778 6 48.0352V44.9639C7.6961 44.7212 9 43.2632 9 41.5C9 39.7368 7.69617 38.2778 6 38.0352V34.9639C7.6961 34.7212 9 33.2632 9 31.5C9 29.7368 7.69617 28.2778 6 28.0352V24.9639C7.6961 24.7212 9 23.2632 9 21.5C9 19.7368 7.69617 18.2778 6 18.0352V14.9639C7.6961 14.7212 9 13.2632 9 11.5C9 9.73675 7.69617 8.27775 6 8.03516V5H125.882Z" fill="white"/>
+<line x1="132.35" y1="12" x2="132.35" y2="112" stroke="#CCCCCC" stroke-width="0.7" stroke-dasharray="3 3"/>
+</g>
+<defs>
+<filter id="filter0_d_1010_428" x="0" y="0" width="466" height="124" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="3"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.11 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1010_428"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1010_428" result="shape"/>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,79 @@
+{
+    "header": {
+        "supportLead": "Cần hỗ trợ?",
+        "supportMessage": "Đội ngũ chăm sóc khách hàng của chúng tôi luôn sẵn sàng 24/7 để hỗ trợ bạn với mọi thắc mắc.",
+        "languageAria": "Chọn ngôn ngữ",
+        "currencyAria": "Chọn đơn vị tiền tệ",
+        "notifications": "Thông báo",
+        "userMenu": {
+            "overview": "Tổng quan",
+            "orders": "Đơn hàng",
+            "addresses": "Địa chỉ",
+            "accountSettings": "Cài đặt tài khoản",
+            "vendor": "Trở thành người bán",
+            "logout": "Đăng xuất"
+        }
+    },
+    "topCategories": {
+        "title": "Danh mục hàng đầu",
+        "emptyState": "Chưa có danh mục nổi bật để hiển thị.",
+        "actions": {
+            "previous": "Danh mục trước đó",
+            "next": "Danh mục tiếp theo"
+        },
+        "pagination": "Đến trang danh mục {{page}}"
+    },
+    "product": {
+        "addToCart": "Thêm vào giỏ hàng"
+    },
+    "navigation": {
+        "allCategories": "Tất cả danh mục",
+        "home": "Trang chủ",
+        "stores": "Cửa hàng",
+        "pages": "Trang",
+        "blog": "Blog",
+        "contact": "Liên hệ"
+    },
+    "stores": {
+            "meta": {
+                "title": "Hệ thống cửa hàng Metmall",
+                "description": "Khám phá các nhà bán uy tín và những cửa hàng thương hiệu chính hãng trên Metmall."
+            },
+        "list": {
+            "heading": "Cửa hàng",
+            "showingLabel": "Hiển thị {{from}}-{{to}} trong tổng số {{total}} cửa hàng",
+            "defaultSellerName": "Người bán Metmall",
+            "defaultAddress": "Chưa có địa chỉ",
+            "visitStore": "Xem cửa hàng",
+            "searchPlaceholder": "Tìm kiếm cửa hàng...",
+            "searchAria": "Tìm kiếm cửa hàng",
+            "emptyTitle": "Không tìm thấy cửa hàng nào",
+            "emptyDescription": "Hãy thay đổi từ khóa tìm kiếm hoặc đặt lại bộ lọc để khám phá thêm đối tác Metmall.",
+            "clearSearch": "Xóa tìm kiếm"
+        }
+    },
+    "account": {
+        "loadMessage": "Chào mừng đến với Metmall!",
+        "login": "Đăng nhập",
+        "register": "Đăng ký"
+    },
+    "checkout": {
+        "forms": {
+            "registerWithDetails": "Đăng ký tài khoản với thông tin trên?"
+        },
+        "errors": {
+            "passwordMin": "Mật khẩu phải có ít nhất 8 ký tự.",
+            "passwordConfirmMismatch": "Xác nhận mật khẩu không khớp.",
+            "emailExists": "Email đã tồn tại, vui lòng đăng nhập."
+        }
+    },
+    "contactPage": {
+        "successTitle": "Submission Successful!",
+        "successSubtitle": "Thank you for contacting us. We will respond via email within 24 business hours.",
+        "backHome": "Back to Home",
+        "success": "Message sent successfully.",
+        "fileTooLarge": "Each file must be 5MB or less.",
+        "invalidType": "Only JPG, PNG, WEBP, PDF, DOC, or DOCX files are allowed.",
+        "uploadFailed": "Unable to upload files. Please try again."
+    }
+}

@@ -1,0 +1,1101 @@
+{
+    "header": {
+        "supportLead": "ត្រូវការជំនួយឬ ?",
+        "supportMessage": "សេវាបម្រើអតិថិជនរបស់យើងមាន 24/7 ដើម្បីជួយអ្នកនូវរាល់សំណួរ ឬបញ្ហានានា។",
+        "greeting": "សួស្ដី,",
+        "languageAria": "ជ្រើសរើសភាសា",
+        "currencyAria": "ជ្រើសរើសរូបិយប័ណ្ណ",
+        "notifications": "ការជូនដំណឹង",
+        "userMenu": {
+            "overview": "ទិដ្ឋភាពទូទៅ",
+            "orders": "ការបញ្ជាទិញ",
+            "notifications": "ការជូនដំណឹង",
+            "addresses": "អាសយដ្ឋាន",
+            "accountSettings": "ការកំណត់គណនី",
+            "vendor": "ក្លាយជាអ្នកលក់",
+            "logout": "ចាកចេញ"
+        }
+    },
+    "topCategories": {
+        "title": "ប្រភេទពេញនិយម",
+        "emptyState": "មិនទាន់មានប្រភេទពិសេសដើម្បីបង្ហាញនៅឡើយទេ។",
+        "actions": {
+            "previous": "ប្រភេទមុន",
+            "next": "ប្រភេទបន្ទាប់"
+        },
+        "pagination": "ទៅកាន់ទំព័រប្រភេទ {{page}}"
+    },
+    "product": {
+        "addToCart": "បន្ថែមទៅក្នុងកន្ត្រក",
+        "buyNow": "ទិញឥឡូវនេះ",
+        "selectVariantFirstMessage": "សូមជ្រើសរើសជម្រើសផលិតផលជាមុនសិន",
+        "errors": {
+            "variantRequired": "សូមជ្រើសរើសជម្រើសផលិតផលជាមុនសិន",
+            "buyNowFailed": "មិនអាចចាប់ផ្ដើមការទូទាត់បាន។ សូមព្យាយាមម្តងទៀត។"
+        }
+    },
+    "productCard": {
+        "addToCompare": "បន្ថែមទៅក្នុងប្រៀបធៀប",
+        "addedToCompare": "បានបន្ថែមទៅក្នុងការប្រៀបធៀប"
+    },
+    "cart": {
+        "pageTitle": "កន្ត្រកទំនិញ",
+        "pageHeader": "កន្ត្រកទំនិញ",
+        "modalTitle": "កន្ត្រកទិញទំនិញ",
+        "closeModal": "បិទកន្ត្រក",
+        "noItemsModal": "កន្ត្រករបស់អ្នកនៅទំនេរ។",
+        "noItemsAlt": "រូបភាពកន្ត្រកទំនេរ",
+        "subtotalLabel": "សរុបរង:",
+        "taxLabel": "ពន្ធ:",
+        "totalLabel": "សរុប:",
+        "checkout": "ទូទាត់ប្រាក់",
+        "goToCart": "ទៅកាន់កន្ត្រកទំនិញ",
+        "backToHome": "ត្រឡប់ទៅទំព័រដើម",
+        "removeItem": "លុបចេញ",
+        "productHeader": "ផលិតផល",
+        "priceColumn": "តម្លៃ",
+        "quantityColumn": "បរិមាណ",
+        "totalColumn": "សរុប",
+        "noItems": "មិនមានផលិតផលក្នុងកន្ត្រករបស់អ្នកទេ។",
+        "cartTotal": "សរុបកន្ត្រកទំនិញ",
+        "shippingNote": "(មិនទាន់គិតថ្លៃដឹកជញ្ជូន)",
+        "continueShopping": "បន្តការទិញទំនិញ",
+        "empty": {
+            "title": "កន្ត្រករបស់អ្នកនៅទំនេរ។"
+        },
+        "coupon": {
+            "title": "លេខកូដប័ណ្ណបញ្ចុះតម្លៃ",
+            "placeholder": "បញ្ចូលលេខកូដប័ណ្ណ",
+            "apply": "ប្រើប្រាស់"
+        },
+        "guestCheckout": {
+            "title": "ទូទាត់ប្រាក់",
+            "noItems": "ទំនិញដែលបានជ្រើសរើសរបស់អ្នកនឹងបង្ហាញនៅទីនេះ។",
+            "signIn": "ចូលគណនីដើម្បីទូទាត់ប្រាក់",
+            "processing": "កំពុងរៀបចំការទូទាត់…",
+            "guestCta": "ទូទាត់ប្រាក់ជាភ្ញៀវ"
+        },
+        "onlyItems": "នៅសល់តែ {{count}} មុខប៉ុណ្ណោះ",
+        "inStock": "មានក្នុងស្តុក",
+        "outOfStock": "អស់ពីស្តុក",
+        "confirmRemove": {
+            "title": "តើអ្នកប្រាកដថាចង់លុបទំនិញនេះចេញពីកន្ត្រកមែនទេ?",
+            "description": "ទំនិញនេះនឹងត្រូវលុបចេញពីកន្ត្រក។ បន្ត?",
+            "itemTitle": "តើអ្នកប្រាកដថាចង់លុបទំនិញនេះចេញពីកន្ត្រកមែនទេ?",
+            "itemDescription": "ទំនិញនេះនឹងត្រូវលុបចេញពីកន្ត្រក។ បន្ត?",
+            "itemsTitle": "តើអ្នកប្រាកដថាចង់លុបទំនិញទាំងនេះចេញពីកន្ត្រកមែនទេ?",
+            "itemsDescription": "ទំនិញទាំងនេះនឹងត្រូវលុបចេញពីកន្ត្រក។ បន្ត?",
+            "cancel": "បោះបង់",
+            "delete": "លុបចេញ"
+        },
+        "checkoutUnavailable": "មិនអាចធ្វើការទូទាត់ប្រាក់បាននៅពេលនេះទេ។",
+        "outOfStockNotice": "ទំនិញមួយចំនួនអស់ពីស្តុកហើយ។ សូមលុបពួកវាចេញ ដើម្បីបន្តការទូទាត់ប្រាក់។"
+    },
+    "search": {
+        "placeholderWireless": "ស្វែងរក “កាសឥតខ្សែ”",
+        "placeholderGaming": "សាកល្បង “ការផ្តល់ជូនកុំព្យូទ័រហ្គេម”",
+        "placeholderSmartHome": "ស្វែងរក “ឧបករណ៍ផ្ទះឆ្លាតវៃ”",
+        "noResults": "រកមិនឃើញលទ្ធផលទេ!",
+        "viewAllResult": "មើលលទ្ធផលទាំងអស់"
+    },
+    "serviceHighlights": {
+        "freeShipping": {
+            "title": "ការដឹកជញ្ជូនឥតគិតថ្លៃ",
+            "description": "ដឹកជញ្ជូនឥតគិតថ្លៃជាមួយការបញ្ចុះតម្លៃ"
+        },
+        "greatSupport": {
+            "title": "ការគាំទ្រដ៏ល្អ 24/7",
+            "description": "ចូលទៅកាន់ការទាក់ទងបានភ្លាមៗ"
+        },
+        "securePayment": {
+            "title": "ការទូទាត់ប្រកបដោយសុវត្ថិភាព 100%",
+            "description": "យើងធានាថាប្រាក់របស់អ្នកមានសុវត្ថិភាព"
+        },
+        "moneyBack": {
+            "title": "ការធានាសងប្រាក់វិញ",
+            "description": "ធានាសងប្រាក់វិញក្នុងរយៈពេល 30 ថ្ងៃ"
+        }
+    },
+    "compare": {
+        "headTitle": "ប្រៀបធៀបផលិតផល",
+        "title": "ប្រៀបធៀប",
+        "heading": "ការប្រៀបធៀបផលិតផល",
+        "refresh": "ផ្ទុកឡើងវិញ",
+        "actions": {
+            "remove": "លុបចេញ",
+            "delete": "លុបចេញ"
+        },
+        "confirmRemove": {
+            "title": "តើអ្នកប្រាកដថាចង់លុបផលិតផលនេះចេញពីបញ្ជីប្រៀបធៀបមែនទេ?",
+            "description": "ផលិតផលនេះនឹងត្រូវបានលុបចេញពីបញ្ជីប្រៀបធៀបរបស់អ្នក។ បន្ត?"
+        },
+        "limitReached": "អ្នកអាចប្រៀបធៀបផលិតផលអតិបរមាបាន 3។ សូមលុបផលិតផលមួយចេញដើម្បីបន្ត។",
+        "empty": {
+            "title": "បញ្ជីប្រៀបធៀបរបស់អ្នកនៅទំនេរ។",
+            "subtitle": "ស្វែងរកផលិតផល ហើយបន្ថែមពួកវាដើម្បីប្រៀបធៀបទន្ទឹមគ្នា។"
+        },
+        "attributes": {
+            "customerFeedback": "មតិយោបល់អតិថិជន",
+            "price": "តម្លៃ",
+            "brand": "ម៉ាកយីហោ",
+            "seller": "អ្នកលក់",
+            "stock": "ស្ថានភាពស្តុក",
+            "description": "ការពិពណ៌នា",
+            "reviews": "{{count}} ការពិនិត្យឡើងវិញ"
+        }
+    },
+    "flashSale": {
+        "endingIn": "បញ្ចប់ក្នុងរយៈពេល",
+        "buyNow": "ទិញឥឡូវនេះ",
+        "status": {
+            "justLaunched": "ទើបតែចាប់ផ្ដើម",
+            "sold": "លក់ដាច់ {{count}}",
+            "runningOut": "ជិតអស់ពីស្តុក",
+            "outOfStock": "អស់ពីស្តុក"
+        },
+        "modal": {
+            "title": "ការលក់ Flash sale បានបញ្ចប់។",
+            "subtitle": "សូមអរគុណសម្រាប់ការចូលរួមជាមួយយើង!",
+            "backHome": "ត្រឡប់ទៅទំព័រដើម",
+            "closing": "នឹងបិទក្នុងរយៈពេល {{seconds}} វិនាទី..."
+        }
+    },
+    "notificationsPage": {
+        "title": "ការជូនដំណឹង",
+        "tabs": {
+            "all": "ទាំងអស់",
+            "order": "ការបញ្ជាទិញ"
+        },
+        "markAllRead": "កត់សម្គាល់ថាបានអានទាំងអស់",
+        "categoryAccount": "គណនី",
+        "empty": {
+            "title": "មិនទាន់មានការជូនដំណឹងនៅឡើយទេ។",
+            "subtitle": "អ្នកបានពិនិត្យរួចរាល់អស់ហើយសម្រាប់ពេលនេះ។"
+        },
+        "viewDetails": "មើលព័ត៌មានលម្អិត",
+        "viewAll": "មើលទាំងអស់"
+    },
+    "navigation": {
+        "allCategories": "គ្រប់ប្រភេទផលិតផល",
+        "home": "ទំព័រដើម",
+        "wishlist": "បញ្ជី​ប្រាថ្នា",
+        "compare": "ប្រៀបធៀប",
+        "notifications": "ការជូនដំណឹង",
+        "account": "គណនី",
+        "stores": "ហាងទំនិញ",
+        "pages": "ទំព័រ",
+        "blog": "ប្លុក",
+        "contact": "ទាក់ទងមកយើង"
+    },
+    "news": {
+        "emptyState": {
+            "title": "មិនមានអត្ថបទទេ។",
+            "imageAlt": "មិនមានអត្ថបទទេ។"
+        },
+        "shareLabel": "ចែករំលែក៖"
+    },
+    "store": {
+        "followers": "អ្នកតាមដាន",
+        "viewShop": "មើលហាង"
+    },
+    "home": {
+        "hotDeals": "ការផ្តល់ជូនពេញនិយម",
+        "bestSeller": "លក់ដាច់បំផុត",
+        "topRated": "វាយតម្លៃខ្ពស់",
+        "shopNow": "ទិញឥឡូវនេះ",
+        "clientTestimonials": "មតិយោបល់ពីអតិថិជន",
+        "latestNews": "ព័ត៌មានថ្មីៗ",
+        "viewAll": "មើលទាំងអស់"
+    },
+    "catalog": {
+        "sortBy": "តម្រៀបតាម:",
+        "resultsFound": "លទ្ធផលដែលរកឃើញ",
+        "filtersButton": "តម្រង",
+        "filterAction": "តម្រង",
+        "clearFilters": "សម្អាតតម្រង",
+        "filtersHeading": "តម្រង",
+        "closeFilters": "បិទតម្រង",
+        "applyFilters": "ប្រើប្រាស់តម្រង",
+        "sections": {
+            "categories": "គ្រប់ប្រភេទផលិតផល",
+            "price": "តម្លៃ",
+            "brand": "ម៉ាកយីហោ",
+            "rating": "វាយតម្លៃ",
+            "tags": "ស្លាក"
+        },
+        "priceRange": {
+            "min": "តម្លៃអប្បបរមា",
+            "max": "តម្លៃអតិបរមា"
+        },
+        "priceLabel": "តម្លៃ:",
+        "noCategories": "មិនមានប្រភេទផលិតផលដែលអាចរកបាន។",
+        "rating": {
+            "filled": "ផ្កាយពេញ",
+            "empty": "ផ្កាយទទេ"
+        },
+        "pagination": {
+            "previous": "ទំព័រមុន",
+            "next": "ទំព័របន្ទាប់"
+        },
+        "activeFilters": {
+            "clearAll": "សម្អាតទាំងអស់",
+            "pricePrefix": "តម្លៃ",
+            "ratingPrefix": "វាយតម្លៃ"
+        },
+        "filters": {
+            "under": "ក្រោម",
+            "over": "លើ",
+            "brand": "ម៉ាកយីហោ",
+            "keywordPlaceholder": "ស្វែងរក..."
+        },
+        "sortOldest": "ចាស់បំផុត",
+        "sortLatest": "ថ្មីបំផុត",
+        "sortPriceLowHigh": "តម្លៃ៖ ទាបទៅខ្ពស់",
+        "sortPriceHighLow": "តម្លៃ៖ ខ្ពស់ទៅទាប",
+        "sortNameAsc": "ឈ្មោះ៖ A - Z",
+        "sortNameDesc": "ឈ្មោះ៖ Z - A",
+        "sortRatingLowHigh": "ការវាយតម្លៃ៖ ទាបទៅខ្ពស់",
+        "sortRatingHighLow": "ការវាយតម្លៃ៖ ខ្ពស់ទៅទាប",
+        "noProductsFound": "រកមិនឃើញផលិតផលទេ",
+        "noProductsMessage": "រកមិនឃើញផលិតផលដែលត្រូវនឹងការជ្រើសរើសរបស់អ្នកទេ។",
+        "searchResults": "លទ្ធផលស្វែងរកសម្រាប់ \"{{query}}\""
+    },
+    "checkout": {
+        "pageTitle": "ការទិញទំនិញ - ទូទាត់ប្រាក់",
+        "layoutTitle": "ទូទាត់ប្រាក់",
+        "breadcrumb": {
+            "cart": "រទេះទំនិញ"
+        },
+        "sections": {
+            "shippingInfo": "ព័ត៌មានដឹកជញ្ជូន",
+            "shippingOptions": "ជម្រើសដឹកជញ្ជូន",
+            "paymentMethod": "វិធីសាស្ត្រទូទាត់",
+            "additionalInfo": "ព័ត៌មានបន្ថែម",
+            "orderSummary": "សេចក្តីសង្ខេបនៃការបញ្ជាទិញ"
+        },
+        "additionalInfo": {
+            "notesLabel": "ចំណាំការបញ្ជាទិញ (ជម្រើស)",
+            "notesPlaceholder": "កំណត់ចំណាំអំពីការបញ្ជាទិញរបស់អ្នក ឧទាហរណ៍ កំណត់ចំណាំពិសេសសម្រាប់ការដឹកជញ្ជូន",
+            "invoiceQuestion": "ត្រូវការវិក្កយបត្រក្រុមហ៊ុន (សូមបំពេញព័ត៌មានក្រុមហ៊ុនរបស់អ្នកដើម្បីទទួលបានវិក្កយបត្រ)?",
+            "notice": "តាមរយៈការដាក់បញ្ជាទិញ អ្នកយល់ព្រមតាមលក្ខខណ្ឌនៃសេវាកម្មរបស់យើង និងទទួលស្គាល់ថាអ្នកបានអានគោលការណ៍ឯកជនភាពរបស់យើងរួចហើយ។ ការទូទាត់របស់អ្នកនឹងត្រូវបានដំណើរការដោយសុវត្ថិភាពយោងតាមគោលការណ៍ឯកជនភាពរបស់អ្នកផ្តល់សេវាទូទាត់របស់យើង។"
+        },
+        "forms": {
+            "selectAddress": "ជ្រើសរើសអាសយដ្ឋានដែលមាន:",
+            "addNewAddress": "បន្ថែមអាសយដ្ឋានថ្មី...",
+            "defaultLabel": "លំនាំដើម",
+            "loginPrompt": "មានគណនីរួចហើយ?",
+            "registerWithDetails": "បង្កើតគណនីដោយប្រើព័ត៌មានខាងលើ?",
+            "labels": {
+                "fullName": "ឈ្មោះពេញ",
+                "email": "អ៊ីមែល",
+                "phone": "ទូរស័ព្ទ",
+                "country": "ប្រទេស",
+                "city": "ខេត្ត/ក្រុង",
+                "district": "ស្រុក/ខណ្ឌ",
+                "precinct": "ឃុំ/សង្កាត់",
+                "street": "ប្លុកផ្លូវ, ឈ្មោះផ្លូវ, លេខផ្ទះ",
+                "address": "អាសយដ្ឋានពេញ"
+            },
+            "placeholders": {
+                "fullName": "ឈ្មោះពេញ",
+                "email": "អាសយដ្ឋានអ៊ីមែល",
+                "phone": "32 444 5643",
+                "country": "ប្រទេស",
+                "city": "ខេត្ត/ក្រុង",
+                "district": "ស្រុក/ខណ្ឌ",
+                "precinct": "ឃុំ/សង្កាត់",
+                "street": "ប្លុកផ្លូវ, ឈ្មោះផ្លូវ, លេខផ្ទះ",
+                "address": "អាសយដ្ឋាន"
+            },
+            "countries": {
+                "cambodia": "កម្ពុជា"
+            }
+        },
+        "shippingOptions": {
+            "express": {
+                "title": "ដឹកជញ្ជូនរហ័ស (Express)",
+                "description": "ដឹកជញ្ជូនក្នុងរយៈពេល 24 ម៉ោង"
+            },
+            "fast": {
+                "title": "ដឹកជញ្ជូនលឿន",
+                "description": "ដឹកជញ្ជូនក្នុងរយៈពេល 1–2 ថ្ងៃ"
+            },
+            "fake": {
+                "title": "ដឹកជញ្ជូនសាកល្បង",
+                "description": "ដឹកជញ្ជូនក្នុងរយៈពេល 3–5 ថ្ងៃ"
+            }
+        },
+        "payment": {
+            "methods": {
+                "cod": {
+                    "label": "ទូទាត់ប្រាក់នៅពេលទទួលបានទំនិញ (COD)",
+                    "description": "សូមបង់ប្រាក់ផ្ទាល់ទៅកាន់អ្នកដឹកជញ្ជូន ប្រសិនបើអ្នកជ្រើសរើសវិធីសាស្ត្រទូទាត់ប្រាក់នៅពេលទទួលបានទំនិញ (COD)។"
+                },
+                "khqr": {
+                    "label": "KHQR",
+                    "description": "ស្កេនដើម្បីទូទាត់ជាមួយកម្មវិធីធនាគារណាមួយ"
+                },
+                "web": {
+                    "label": "ការទូទាត់តាមអ៊ីនធឺណិត",
+                    "description": "បញ្ជូនបន្តទៅកាន់ច្រកទូទាត់ប្រាក់ប្រកបដោយសុវត្ថិភាព"
+                },
+                "emoney": {
+                    "label": "eMoney"
+                }
+            },
+            "groups": {
+                "offline": "ការទូទាត់ក្រៅបណ្តាញ",
+                "online": "ការទូទាត់តាមអ៊ីនធឺណិត"
+            },
+            "cardNumber": "លេខកាត",
+            "cardNumberPlaceholder": "1234 5678 9010 0101",
+            "expiryDate": "ថ្ងៃផុតកំណត់",
+            "expiryPlaceholder": "05/26",
+            "cvvLabel": "CVV/CVC",
+            "cvvPlaceholder": "CVV/CVC",
+            "cardholderName": "ឈ្មោះម្ចាស់កាត",
+            "cardholderPlaceholder": "ឈ្មោះម្ចាស់កាត",
+            "saveCard": "រក្សាទុកកាតសម្រាប់ការទូទាត់នាពេលអនាគត",
+            "addCard": "បន្ថែមប័ណ្ណ"
+        },
+        "coupon": {
+            "title": "លេខកូដប័ណ្ណ ({{count}})",
+            "toggleLabel": "តើអ្នកមានលេខកូដប័ណ្ណបញ្ចុះតម្លៃដែរឬទេ?",
+            "placeholder": "សូមបញ្ចូលកូដគូប៉ុង",
+            "apply": "ប្រើប្រាស់",
+            "remove": "លុបចេញ",
+            "invalid": "លេខកូដប័ណ្ណនេះមិនត្រឹមត្រូវ ឬហួសសុពលភាព!",
+            "emptyMessage": "មិនមានប័ណ្ណសម្រាប់ប្រើប្រាស់ទេ។",
+            "percentageDescription": "បញ្ចុះតម្លៃ {{discount}}% សម្រាប់ការបញ្ជាទិញទាំងអស់",
+            "shippingDescription": "ដឹកជញ្ជូនឥតគិតថ្លៃសម្រាប់ការបញ្ជាទិញដែលមានថ្លៃដឹកជញ្ជូនតិចជាង ឬស្មើ ${{threshold}}"
+        },
+        "messages": {
+            "emptyCart": "កន្ត្រករបស់អ្នកនៅទំនេរ។ សូមបន្ថែមផលិតផលដើម្បីបន្តការទូទាត់។",
+            "completeShippingInfo": "សូមបំពេញព័ត៌មានដឹកជញ្ជូនរបស់អ្នកដើម្បីបន្ត។"
+        },
+        "actions": {
+            "processing": "កំពុងដំណើរការ...",
+            "checkout": "ទូទាត់ប្រាក់ ({{count}})"
+        },
+        "errors": {
+            "unableToComplete": "មិនអាចបញ្ចប់ការទូទាត់បានទេ។ សូមព្យាយាមម្តងទៀត។",
+            "pleaseEnter": "សូមបញ្ចូល {{field}}",
+            "emailInvalid": "ទម្រង់អ៊ីមែលមិនត្រឹមត្រូវ។",
+            "validation": "សូមបំពេញគ្រប់ប្រអប់ដែលតម្រូវ",
+            "passwordMin": "ពាក្យសម្ងាត់ត្រូវមានយ៉ាងហោចណាស់ 8 តួអក្សរ។",
+            "passwordConfirmMismatch": "ការបញ្ជាក់ពាក្យសម្ងាត់មិនត្រឹមត្រូវទេ។",
+            "emailExists": "គណនីនេះមានរួចហើយ។ សូមព្យាយាមម្តងទៀតជាមួយគណនីផ្សេង។",
+            "required": {
+                "fullName": "សូមបញ្ចូលឈ្មោះពេញ។",
+                "email": "សូមបញ្ចូលអាសយដ្ឋានអ៊ីមែល។",
+                "phone": "សូមបញ្ចូលលេខទូរស័ព្ទ។",
+                "province": "សូមជ្រើសរើសខេត្ត/ក្រុង។",
+                "district": "សូមជ្រើសរើសស្រុក/ខណ្ឌ។",
+                "commune": "សូមជ្រើសរើសឃុំ/សង្កាត់។",
+                "address": "សូមបញ្ចូលអាសយដ្ឋាន។",
+                "password": "សូមបញ្ចូលពាក្យសម្ងាត់។",
+                "passwordConfirmation": "សូមបញ្ចូលពាក្យសម្ងាត់ដែលបញ្ជាក់។"
+            }
+        },
+        "qr": {
+            "title": "បង់ប្រាក់តាម KHQR",
+            "description": "ស្កេនដោយកម្មវិធី Bakong ឬកម្មវិធី Mobile Banking ដែលគាំទ្រ KHQR",
+            "download": "ទាញយក QR",
+            "fee": "ឥតគិតថ្លៃ",
+            "unavailable": "មិនមានទិន្នន័យ QR ទេ។ សូមព្យាយាមម្តងទៀត។",
+            "backToCheckout": "ត្រឡប់ទៅការទូទាត់"
+        },
+        "orderSummary": {
+            "reviews": "({{count}} ការពិនិត្យឡើងវិញ)",
+            "itemTax": "ពន្ធ (10%):",
+            "subtotal": "សរុបរង:",
+            "tax": "ពន្ធ:",
+            "coupon": "លេខកូដប័ណ្ណ:",
+            "discount": "ការបញ្ចុះតម្លៃ:",
+            "shipping": "ថ្លៃដឹកជញ្ជូន:",
+            "shippingFee": "ថ្លៃដឹកជញ្ជូន",
+            "total": "សរុប",
+            "provider": {
+                "fake": "ដឹកជញ្ជូនសាកល្បង",
+                "viettelPost": "Viettel Post"
+            }
+        }
+    },
+    "detailTabs": {
+        "description": "ការពិពណ៌នា",
+        "specification": "លក្ខណៈបច្ចេកទេសផលិតផល",
+        "reviews": "មតិយោបល់អតិថិជន",
+        "viewDetails": "មើលព័ត៌មានលម្អិត",
+        "viewLess": "មើលតិចជាងមុน"
+    },
+    "reviews": {
+        "customerReviews": "ការវាយតម្លៃ និង មតិយោបល់ពីអតិថិជន",
+        "basedOnReviews": "ផ្អែកលើ {{count}} ការពិនិត្យឡើងវិញ",
+        "filterBy": "តម្រងតាម:",
+        "withPictureWithCount": "មានរូបភាព ({{count}})",
+        "noReviewsFound": "មិនរកឃើញការពិនិត្យឡើងវិញទេ",
+        "noReviewsFoundAlt": "រូបភាពមិនមានការពិនិត្យឡើងវិញ"
+    },
+    "productDetail": {
+        "relatedProducts": "ផលិតផលដែលពាក់ព័ន្ធ",
+        "shareLabel": "ចែករំលែកផលិតផល:",
+        "share": {
+            "copy": "ចម្លងតំណភ្ជាប់"
+        },
+        "brand": "ម៉ាកយីហោ:",
+        "sold": "លក់ដាច់:",
+        "stock": {
+            "inStock": "មានក្នុងស្តុក",
+            "outOfStock": "អស់ពីស្តុក"
+        },
+        "reviewsLabel": "({{count}} ការពិនិត្យឡើងវិញ)",
+        "fields": {
+            "sku": "SKU:",
+            "category": "ប្រភេទ:",
+            "tag": "ស្លាក:",
+            "brand": "ម៉ាកយីហោ:"
+        }
+    },
+    "orderStatus": {
+        "pageTitle": "ស្ថានភាពការបញ្ជាទិញ",
+        "layoutTitle": "ស្ថានភាពការបញ្ជាទិញ",
+        "hero": {
+            "alt": "ការបញ្ជាទិញបានជោគជ័យ",
+            "title": "ការបញ្ជាទិញរបស់អ្នកត្រូវបានដាក់ដោយជោគជ័យ",
+            "subtitle": "សូមអរគុណសម្រាប់ការទិញផលិតផលរបស់យើង!"
+        },
+        "errors": {
+            "missingOrder": "រកមិនឃើញលេខយោងការបញ្ជាទិញ។",
+            "loadFailed": "មិនអាចផ្ទុកព័ត៌មានលម្អិតនៃការបញ្ជាទិញរបស់អ្នកបានទេ។"
+        },
+        "loading": "កំពុងផ្ទុកព័ត៌មានលម្អិតនៃការបញ្ជាទិញ...",
+        "customerInfo": {
+            "title": "ព័ត៌មានអតិថិជន",
+            "fullName": "ឈ្មោះពេញ:",
+            "phone": "ទូរស័ព្ទ:",
+            "email": "អ៊ីមែល:",
+            "address": "អាសយដ្ឋានដឹកជញ្ជូន:",
+            "paymentMethodLabel": "វិធីសាស្ត្រទូទាត់:",
+            "paymentMethod": "ទូទាត់ប្រាក់នៅពេលទទួលបានទំនិញ",
+            "paymentStatusLabel": "ស្ថានភាពការទូទាត់:"
+        },
+        "paymentStatus": {
+            "pending": "រង់ចាំ"
+        },
+        "paymentProof": {
+            "title": "ភស្តុតាងនៃការទូទាត់",
+            "description": "ដើម្បីដំណើរការឱ្យបានរហ័ស សូមមេត្តាបង្ហោះច្បាប់ចម្លងនៃភស្តុតាងនៃការទូទាត់របស់អ្នក:",
+            "choose": "ជ្រើសរើសឯកសារ",
+            "upload": "បង្ហោះ",
+            "helpText": "អ្នកអាចបង្ហោះប្រភេទឯកសារដូចខាងក្រោម៖ jpg, jpeg, png, pdf និងទំហំឯកសារអតិបរមាគឺ 2MB។"
+        },
+        "buttons": {
+            "continueShopping": "បន្តការទិញទំនិញ",
+            "viewOrder": "មើលការបញ្ជាទិញ"
+        },
+        "summary": {
+            "heading": "លេខបញ្ជាទិញ:",
+            "empty": "រកមិនឃើញទំនិញសម្រាប់ការបញ្ជាទិញនេះទេ។",
+            "reviews": "({{count}} ការពិនិត្យឡើងវិញ)",
+            "subtotal": "សរុបរង",
+            "tax": "ពន្ធ",
+            "discount": "ការបញ្ចុះតម្លៃ",
+            "shipping": "ថ្លៃដឹកជញ្ជូន",
+            "total": "សរុប"
+        }
+    },
+    "common": {
+        "home": "ទំព័រដើម",
+        "all": "ទាំងអស់",
+        "and": "និង",
+        "viewAll": "មើលទាំងអស់",
+        "cancel": "បោះបង់",
+        "arrowLeftAlt": "ព្រួញទៅឆ្វេង",
+        "store": "ហាង",
+        "storeDetails": "ព័ត៌មានលម្អិតអំពីហាង",
+        "productsList": "បញ្ជីផលិតផល",
+        "aboutStore": "អំពីហាង",
+        "searchPlaceholder": "ស្វែងរក...",
+        "continueReading": "បន្តការអាន"
+    },
+    "wishlist": {
+        "confirmRemove": {
+            "title": "តើអ្នកប្រាកដថាចង់លុបទំនិញនេះចេញពីបញ្ជីប្រាថ្នាមែនទេ?",
+            "description": "ទំនិញនេះនឹងត្រូវលុបចេញពីបញ្ជីប្រាថ្នារាងរបស់អ្នក។ បន្ត?",
+            "itemsTitle": "តើអ្នកប្រាកដថាចង់លុបទំនិញទាំងនេះចេញពីបញ្ជីប្រាថ្នាមែនទេ?",
+            "itemsDescription": "ទំនិញទាំងនេះនឹងត្រូវលុបចេញពីបញ្ជីប្រាថ្នារបស់អ្នក។ បន្ត?"
+        },
+        "empty": {
+            "imageAlt": "បញ្ជីប្រាថ្នាទទេ",
+            "title": "បញ្ជីប្រាថ្នារបស់អ្នកទទេ",
+            "backHome": "ត្រឡប់ទៅទំព័រដើម"
+        },
+        "modal": {
+            "title": "បញ្ជីប្រាថ្នា ({{count}})",
+            "closeAria": "បិទបញ្ជីប្រាថ្នា",
+            "closeAlt": "បិទ",
+            "empty": {
+                "title": "បញ្ជីប្រាថ្នារបស់អ្នកទទេ",
+                "description": "ចុចរូបបេះដូងលើផលិតផលណាមួយដើម្បីរក្សាទុក។"
+            },
+            "viewProduct": "មើលផលិតផល",
+            "viewProductAria": "មើល {{name}}",
+            "goToWishlist": "ទៅកាន់បញ្ជីប្រាថ្នា",
+            "continueShopping": "បន្តការទិញទំនិញ"
+        },
+        "removeLabel": "លុបចេញ",
+        "removeAllLabel": "លុបទាំងអស់",
+        "deleteButton": "លុបចេញ",
+        "table": {
+            "product": "ផលិតផល",
+            "price": "តម្លៃ",
+            "status": "ស្ថានភាព",
+            "inStock": "មានក្នុងស្តុក",
+            "outOfStock": "អស់ពីស្តុក",
+            "store": "ហាង"
+        }
+    },
+    "footer": {
+        "account": {
+            "title": "គណនីរបស់ខ្ញុំ",
+            "trackOrders": "តាមដានការបញ្ជាទិញ",
+            "shipping": "ការដឹកជញ្ជូន",
+            "myAccount": "គណនីរបស់ខ្ញុំ",
+            "orderHistory": "ប្រវត្តិការបញ្ជាទិញ",
+            "wishlist": "បញ្ជីប្រាថ្នា",
+            "returns": "ការប្តូរទំនិញវិញ"
+        },
+        "info": {
+            "title": "ព័ត៌មាន",
+            "story": "រឿងរ៉ាវរបស់យើង",
+            "careers": "ឱកាសការងារ",
+            "privacy": "គោលការណ៍ឯកជនភាព",
+            "news": "ព័ត៌មានចុងក្រោយ",
+            "contact": "ទាក់ទងមកយើង"
+        },
+        "contact": {
+            "description": "Metmall គឺជាវេទិកាទិញទំនិញតាមអ៊ីនធឺណិតដែលផ្តល់ជូននូវផលិតផលពិតៗយ៉ាងសំបូរបែប ក្នុងតម្លៃប្រកួតប្រជែង ការដឹកជញ្ជូនរហ័ស និងការគាំទ្រអតិថិជនដោយយកចិត្តទុកដាក់។",
+            "orLabel": "ឬ"
+        },
+        "download": {
+            "title": "ទាញយកកម្មវិធី"
+        },
+        "copyright": "Metfone។ រក្សាសិទ្ធិគ្រប់យ៉ាង © រក្សាសិទ្ធិឆ្នាំ 2025"
+    },
+    "newsletter": {
+        "title": "ចុះឈ្មោះសម្រាប់ព្រឹត្តិបត្រព័ត៌មានរបស់យើង",
+        "description": "បន្តទទួលបានព័ត៌មានថ្មីៗអំពីផលិតផលចុងក្រោយ ការផ្តល់ជូនផ្តាច់មុខ និងការផ្សព្វផ្សាយពិសេសៗរបស់យើង។",
+        "placeholder": "អាសយដ្ឋានអ៊ីមែលរបស់អ្នក",
+        "subcribe-placeholder": "បញ្ចូលអ៊ីមែលរបស់អ្នក",
+        "cta": "ចុះឈ្មោះ",
+        "modalTitle": "ចុះឈ្មោះសម្រាប់ព្រឹត្តិបត្រព័ត៌មានរបស់យើង",
+        "modalDescriptionPrefix": "ជាវព័ត៌មានថ្មីៗរបស់យើង ហើយសន្សំបាន ",
+        "modalDescriptionDiscount": "20%",
+        "modalDescriptionSuffix": " ជាមួយកូដបញ្ចុះតម្លៃថ្ងៃនេះ។",
+        "noShowLabel": "កុំបង្ហាញផ្ទាំងនេះម្តងទៀត",
+        "imageAlt": "កន្ត្រកទិញទំនិញជាមួយកាដូ"
+    },
+    "contactPage": {
+        "title": "ទាក់ទងមកយើង",
+        "description": "មានសំណួរអំពីការបញ្ជាទិញរបស់អ្នកទេ? សូមទាក់ទងក្រុមការងាររបស់យើងតាមទូរស័ព្ទ អ៊ីមែល ឬទម្រង់ទំនាក់ទំនង។",
+        "heading": "យើងនៅទីនេះដើម្បីជួយអ្នក",
+        "subheading": "មានសំណួរអំពីការបញ្ជាទិញរបស់អ្នកទេ? សូមបំពេញទម្រង់ខាងក្រោម។",
+        "supportImageAlt": "រូបភាពក្រុមគាំទ្រ",
+        "successTitle": "បានបញ្ជូនដោយជោគជ័យ!",
+        "successSubtitle": "សូមអរគុណដែលបានទាក់ទងមកយើង។ យើងនឹងឆ្លើយតបតាមអ៊ីមែលក្នុងរយៈពេល 24 ម៉ោងធ្វើការ។",
+        "backHome": "ត្រឡប់ទៅទំព័រដើម",
+        "success": "បានផ្ញើសារដោយជោគជ័យ។",
+        "fileTooLarge": "ឯកសារត្រូវតែតូចជាង ឬស្មើ 5MB។",
+        "invalidType": "អនុញ្ញាតតែ JPG, PNG, WEBP, PDF, DOC ឬ DOCX ប៉ុណ្ណោះ។",
+        "uploadFailed": "មិនអាចផ្ទុកឯកសារឡើងបានទេ។ សូមព្យាយាមម្តងទៀត។",
+        "info": {
+            "callUs": "ហៅមកយើង",
+            "emailSupport": "គាំទ្រតាមអ៊ីមែល",
+            "social": "បណ្ដាញសង្គម",
+            "officeAddress": "អាសយដ្ឋានការិយាល័យរបស់យើង",
+            "officeAddressText": "អគារលេខ 199 ផ្លូវ Mao Tse Toung (ផ្លូវ 245) សង្កាត់ទួលស្វាយព្រៃ 2 ខណ្ឌបឹងកេងកង ភ្នំពេញ ព្រះរាជាណាចក្រកម្ពុជា។"
+        },
+        "form": {
+            "optional": "(ជាជម្រើស)",
+            "fullName": {
+                "label": "ឈ្មោះពេញ",
+                "placeholder": "ឈ្មោះពេញ"
+            },
+            "email": {
+                "label": "អាសយដ្ឋានអ៊ីមែល",
+                "placeholder": "អាសយដ្ឋានអ៊ីមែល"
+            },
+            "subject": {
+                "label": "ប្រធានបទ",
+                "placeholder": "ជ្រើសរើសប្រធានបទ"
+            },
+            "subjects": {
+                "orderIssue": "បញ្ហាការបញ្ជាទិញ",
+                "paymentIssue": "បញ្ហាការបង់ប្រាក់",
+                "deliveryIssue": "បញ្ហាការដឹកជញ្ជូន",
+                "refundReturn": "សងប្រាក់ / ត្រឡប់ទំនិញ",
+                "productInformation": "ព័ត៌មានអំពីផលិតផល",
+                "accountIssue": "បញ្ហាគណនី",
+                "other": "ផ្សេងទៀត"
+            },
+            "orderId": {
+                "label": "លេខសម្គាល់ការបញ្ជាទិញ (ជាជម្រើស)",
+                "placeholder": "លេខសម្គាល់ការបញ្ជាទិញ"
+            },
+            "message": {
+                "label": "សារ",
+                "placeholder": "បញ្ចូលសាររបស់អ្នកនៅទីនេះ..."
+            },
+            "attachment": {
+                "label": "ឯកសារភ្ជាប់",
+                "uploading": "កំពុងផ្ទុកឡើង...",
+                "uploadCta": "ផ្ទុកឡើងរូបភាព ឬឯកសារ",
+                "hint": "JPG, PNG, WEBP, PDF ឬ DOCX ទំហំអតិបរមា 5MB (នៅសល់ {{count}} ស្លុត{{documentSuffix}})",
+                "documentSuffix": ", នៅសល់ 1 ស្លុតឯកសារ"
+            },
+            "submit": "បញ្ជូន",
+            "submitting": "កំពុងបញ្ជូន..."
+        }
+    },
+    "settings": {
+        "avatarUpdated": "រូបថតប៊ូទូបានធ្វើបច្ចុប្បន្នភាពដោយជោគជ័យ។",
+        "unableUploadAvatar": "មិនអាចផ្ទុករូបថតបានទេ។",
+        "profileUpdated": "បានធ្វើបច្ចុប្បន្នភាពប្រវត្តិរូបដោយជោគជ័យ។",
+        "passwordUpdated": "បានធ្វើបច្ចុប្បន្នភាពពាក្យសម្ងាត់ដោយជោគជ័យ។",
+        "phoneRequired": "វាលលេខទូរស័ព្ទគឺចាំបាច់។",
+        "profileInformation": "ព័ត៌មានប្រវត្តិរូប",
+        "accountSettings": "ការកំណត់គណនី",
+        "fullName": "ឈ្មោះពេញ",
+        "dateOfBirth": "ថ្ងៃខែឆ្នាំកំណើត",
+        "emailAddress": "អាសយដ្ឋានអ៊ីមែល",
+        "phoneNumber": "លេខទូរស័ព្ទ",
+        "sex": "ភេទ",
+        "male": "ប្រុស",
+        "female": "ស្រី",
+        "other": "ផ្សេងទៀត",
+        "update": "ធ្វើបច្ចុប្បន្នភាព",
+        "changePassword": "ផ្លាស់ប្តូរពាក្យសម្ងាត់",
+        "currentPassword": "ពាក្យសម្ងាត់បច្ចុប្បន្ន",
+        "password": "ពាក្យសម្ងាត់",
+        "confirmPassword": "បញ្ជាក់ពាក្យសម្ងាត់",
+        "deleteAccount": "លុបគណនី",
+        "deleteAccountDescription":
+            "លុបគណនី និងទិន្នន័យពាក់ព័ន្ធទាំងអស់ជាអចិន្ត្រៃយ៍។",
+        "warning": "ការព្រមាន",
+        "deleteWarning":
+            "សកម្មភាពនេះនឹងលុបគណនី និងទិន្នន័យពាក់ព័ន្ធទាំងអស់ជាអចិន្ត្រៃយ៍ និងមិនអាចត្រឡប់វិញបានទេ។ សូមប្រាកដចិត្តមុនពេលបន្ត។",
+        "deleteYourAccount": "លុបគណនីរបស់អ្នក"
+    },
+    "account": {
+        "navigation": {
+            "overview": "ទិដ្ឋភាពទូទៅ",
+            "orders": "ការបញ្ជាទិញ",
+            "notifications": "ការជូនដំណឹង",
+            "addresses": "អាសយដ្ឋាន",
+            "settings": "ការកំណត់គណនី",
+            "language": "ភាសា",
+            "currency": "រូបិយប័ណ្ណ",
+            "logout": "ចាកចេញ"
+        },
+        "titles": {
+            "overview": "ទិដ្ឋភាពទូទៅ"
+        },
+        "welcomeBack": "សូមស្វាគមន៍ការត្រឡប់មកវិញ",
+        "dashboardDescription": "គ្រប់គ្រងគណនីរបស់អ្នក មើលការបញ្ជាទិញ និងធ្វើបច្ចុប្បន្នភាពការកំណត់ពីផ្ទាំងគ្រប់គ្រងផ្ទាល់ខ្លួន។",
+        "quickActions": {
+            "orders": {
+                "title": "មើលការបញ្ជាទិញ",
+                "description": "តាមដានការបញ្ជាទិញថ្មីៗ និងប្រវត្តិការបញ្ជាទិញ",
+                "action": "មើលការបញ្ជាទិញ"
+            },
+            "addresses": {
+                "title": "គ្រប់គ្រងអាសយដ្ឋាន",
+                "description": "ធ្វើបច្ចុប្បន្នភាពអាសយដ្ឋានដឹកជញ្ជូន និងអាសយដ្ឋានបង់ប្រាក់",
+                "action": "គ្រប់គ្រងអាសយដ្ឋាន"
+            },
+            "settings": {
+                "title": "ការកំណត់គណនី",
+                "description": "កែប្រែប្រវត្តិរូប និងព័ត៌មានគណនី",
+                "action": "កែប្រែគណនី"
+            }
+        },
+        "overview": {
+            "uploadingAvatar": "កំពុងផ្ទុករូបថតបុគ្គលិក...",
+            "errors": {
+                "invalidAvatarType": "អនុញ្ញាតតែ JPEG/PNG/WebP ប៉ុណ្ណោះ។",
+                "avatarTooLarge": "រូបថតបុគ្គលិកត្រូវតែ ≤ 5MB។",
+                "uploadFailed": "ផ្ទុកឡើងមិនបាន។",
+                "unableUploadAvatar": "មិនអាចផ្ទុករូបថតបុគ្គលិកបានទេ។"
+            }
+        },
+        "mobile": {
+            "languageDialogTitle": "សូមជ្រើសភាសា",
+            "currencyDialogTitle": "សូមជ្រើសរូបិយប័ណ្ណ",
+            "userAvatarAlt": "រូបថតបុគ្គលិក"
+        },
+        "orders": {
+            "headTitle": "ការបញ្ជាទិញរបស់ខ្ញុំ",
+            "searchAria": "ស្វែងរកការបញ្ជាទិញ",
+            "backToOverviewAria": "ត្រឡប់ទៅទិដ្ឋភាពទូទៅគណនី",
+            "pagination": {
+                "previous": "មុន",
+                "next": "បន្ទាប់"
+            }
+        },
+        "loadMessage": "សូមស្វាគមន៍មកកាន់ Metmall!",
+        "login": "ចូលគណនី",
+        "register": "ចុះឈ្មោះ"
+    },
+    "addresses": {
+        "title": "អាសយដ្ឋាន",
+        "pageTitle": "អាសយដ្ឋានរបស់ខ្ញុំ",
+        "addNewAddress": "បន្ថែមអាសយដ្ឋានថ្មី",
+        "addNewAction": "បន្ថែមអាសយដ្ឋានថ្មី",
+        "updateAddressAction": "កែប្រែអាសយដ្ឋាន",
+        "updateAddressTitle": "កែប្រែអាសយដ្ឋាន",
+        "addressAdded": "បានបន្ថែមអាសយដ្ឋានដោយជោគជ័យ។",
+        "addressUpdated": "បានធ្វើបច្ចុប្បន្នភាពអាសយដ្ឋានដោយជោគជ័យ។",
+        "addressDeleted": "បានលុបអាសយដ្ឋាន។",
+        "invalidEmailFormat": "ទម្រង់អាសយដ្ឋានអ៊ីមែលមិនត្រឹមត្រូវ។",
+        "addressType": "ប្រភេទអាសយដ្ឋាន",
+        "home": "ផ្ទះ",
+        "office": "ការិយាល័យ",
+        "setDefault": "កំណត់ជាអាសយដ្ឋានលំនាំដើម",
+        "cancel": "បោះបង់",
+        "add": "បន្ថែម",
+        "save": "រក្សាទុក",
+        "edit": "កែប្រែ",
+        "delete": "លុប",
+        "default": "លំនាំដើម",
+        "deleteConfirmTitle": "តើអ្នកប្រាកដទេថាចង់លុបអាសយដ្ឋាននេះ?",
+        "deleteConfirmDescription": "អាសយដ្ឋាននេះនឹងត្រូវលុបចេញជាប្រចាំ។ បន្ត?"
+    },
+    "orderTracking": {
+        "heading": "តាមដានការបញ្ជាទិញរបស់អ្នក",
+        "label": "លេខតាមដាន",
+        "placeholder": "បញ្ចូលលេខតាមដាន",
+        "cta": "តាមដានការបញ្ជាទិញ"
+    },
+    "orderTrackingPage": {
+        "headTitle": "តាមដានការបញ្ជាទិញ",
+        "breadcrumb": "ការតាមដានការបញ្ជាទិញ",
+        "heroTitle": "ការតាមដានការបញ្ជាទិញ",
+        "status": {
+            "heading": "ស្ថានភាពការបញ្ជាទិញ:",
+            "estimatedDelivery": "កាលបរិច្ឆេទដឹកជញ្ជូនដែលរំពឹងទុក:",
+            "estimateMissing": "មិនមាន"
+        },
+        "statuses": {
+            "ordered": "ការបញ្ជាទិញត្រូវបានដាក់",
+            "order_placed": "ការបញ្ជាទិញត្រូវបានដាក់",
+            "payment_confirmed": "ការទូទាត់ត្រូវបានបញ្ជាក់",
+            "waiting_confirmation": "កំពុងរង់ចាំការបញ្ជាក់",
+            "waiting_payment": "កំពុងរង់ចាំការបង់ប្រាក់",
+            "packaging": "កំពុងរៀបចំទំនិញ",
+            "ready_to_ship": "រួចរាល់សម្រាប់ការដឹកជញ្ជូន",
+            "handover": "បានប្រគល់ជូនភ្នាក់ងារដឹកជញ្ជូន",
+            "handed_over_to_carrier": "បានប្រគល់ជូនភ្នាក់ងារដឹកជញ្ជូន",
+            "delivering": "កំពុងដឹកជញ្ជូន",
+            "delivered": "បានដឹកជញ្ជូនដល់",
+            "cancelled": "បានលុបចោល"
+        },
+        "steps": {
+            "ordered": "បានបញ្ជាទិញ",
+            "packaging": "កំពុងវេចខ្ចប់",
+            "delivering": "កំពុងដឹកជញ្ជូន",
+            "delivered": "បានដឹកជញ្ជូនដល់"
+        },
+        "summary": {
+            "orderFallback": "ការបញ្ជាទិញ",
+            "productCount_one": "{{count}} ផលិតផល",
+            "productCount_other": "{{count}} ផលិតផល",
+            "noProducts": "មិនមានផលិតផល",
+            "viewDetails": "មើលព័ត៌មានលម្អិតការបញ្ជាទិញ",
+            "orderPlacedIn": "បានបញ្ជាទិញនៅថ្ងៃទី {{date}} វេលាម៉ោង {{time}}",
+            "orderDatePending": "កាលបរិច្ឆេទបញ្ជាទិញកំពុងរង់ចាំ"
+        },
+        "timeline": {
+            "heading": "កំណត់ត្រាការតាមដាន",
+            "emptyState": "ព័ត៌មានថ្មីៗនៃការតាមដាននឹងបង្ហាញនៅទី đây នៅពេលដែលកញ្ចប់ទំនិញត្រូវបានប្រគល់ជូនអ្នកដឹកជញ្ជូន។",
+            "carrierIcon": "រូបតំណាងអ្នកដឹកជញ្ជូន",
+            "copyIcon": "ចម្លង"
+        },
+        "noResults": {
+            "heading": "រកមិនឃើញលទ្ធផលទេ។",
+            "description": "សូមពិនិត្យមើលលេខតាមដានរបស់អ្នក ហើយព្យាយាមម្តងទៀត។"
+        }
+    },
+    "orders": {
+        "search": {
+            "placeholderLong": "ស្វែងរកតាមឈ្មោះអ្នកលក់ លេខបញ្ជាទិញ ឬឈ្មោះផលិតផល"
+        },
+        "statuses": {
+            "waiting_payment": "កំពុងរង់ចាំការបង់ប្រាក់",
+            "waiting_confirmation": "កំពុងរង់ចាំការបញ្ជាក់",
+            "packaging": "កំពុងវេចខ្ចប់",
+            "delivering": "កំពុងដឹកជញ្ជូន",
+            "completed": "បានបញ្ចប់",
+            "cancelled": "បានលុបចោល"
+        },
+        "actions": {
+            "payNow": "បង់ប្រាក់ឥឡូវនេះ",
+            "cancelOrder": "លុបចោលការបញ្ជាទិញ",
+            "contactSeller": "ទាក់ទងអ្នកលក់",
+            "trackOrder": "តាមដានការបញ្ជាទិញ",
+            "markAsReceived": "សម្គាល់ថាបានទទួល",
+            "returnProducts": "សងផលិតផល",
+            "rate": "វាយតម្លៃ",
+            "buyAgain": "ទិញម្តងទៀត"
+        },
+        "details": {
+            "title": "ព័ត៌មានលម្អិតការបញ្ជាទិញ",
+            "iconAlt": "ព័ត៌មានលម្អិតការបញ្ជាទិញ",
+            "copyOrderNumber": "ចម្លងលេខបញ្ជាទិញ",
+            "deliverBy": "ដឹកជញ្ជូនមុន {{date}}",
+            "backToOrders": "ត្រឡប់ទៅបញ្ជីការបញ្ជាទិញ",
+            "backToOrdersAria": "ត្រឡប់ទៅការបញ្ជាទិញគណនី",
+            "backToOrderList": "ត្រឡប់ទៅបញ្ជីការបញ្ជាទិញ",
+            "labels": {
+                "orderInformation": "ព័ត៌មានការបញ្ជាទិញ",
+                "paymentMethod": "វិធីសាស្រ្តបង់ប្រាក់",
+                "paymentStatus": "ស្ថានភាពការទូទាត់",
+                "estimatedDelivery": "កាលបរិច្ឆេទដឹកជញ្ជូនប៉ាន់ស្មាន",
+                "shippingInformation": "ព័ត៌មានដឹកជញ្ជូន",
+                "fullName": "ឈ្មោះពេញ",
+                "phone": "លេខទូរស័ព្ទ",
+                "address": "អាសយដ្ឋាន",
+                "orderNote": "កំណត់ចំណាំការបញ្ជាទិញ",
+                "noNotesProvided": "មិនមានកំណត់ចំណាំទេ។",
+                "subtotal": "សរុបរង",
+                "tax": "ពន្ធ",
+                "discount": "បញ្ចុះតម្លៃ",
+                "shippingFee": "ថ្លៃដឹកជញ្ជូន",
+                "total": "សរុប",
+                "totalAmount": "ចំនួនសរុប",
+                "shippingDetails": "ព័ត៌មានលម្អិតដឹកជញ្ជូន",
+                "carrier": "ភ្នាក់ងារដឹកជញ្ជូន",
+                "shippingCode": "លេខកូដដឹកជញ្ជូន",
+                "shippingOption": "ជម្រើសដឹកជញ្ជូន",
+                "trackOrderLink": "ចុចទីនេះដើម្បីតាមដានការបញ្ជាទិញ"
+            },
+            "fallbacks": {
+                "carrier": "Viettel Post",
+                "shippingMethod": "ការដឹកជញ្ជូនស្តង់ដារ",
+                "deliveryEstimate": "ដឹកជញ្ជូនក្នុងរយៈពេល 3–5 ថ្ងៃ",
+                "trackingUnavailable": "មិនមាន"
+            },
+            "statusLabels": {
+                "ordered": "បានបញ្ជាទិញ",
+                "packaging": "កំពុងរៀបចំទំនិញ",
+                "delivering": "កំពុងដឹកជញ្ជូន",
+                "delivered": "បានដឹកជញ្ជូនដល់"
+            }
+        },
+        "review": {
+            "title": "ចែករំលែកបទពិសោធន៍របស់អ្នក",
+            "pageTitle": "វាយតម្លៃផលិតផល",
+            "breadcrumb": "វាយតម្លៃផលិតផល",
+            "rateExperience": "វាយតម្លៃបទពិសោធន៍របស់អ្នក",
+            "ratingLabels": {
+                "terrible": "អាក្រក់ខ្លាំង",
+                "poor": "អាក្រក់",
+                "average": "មធ្យម",
+                "good": "ល្អ",
+                "excellent": "ល្អឥតខ្ចោះ"
+            },
+            "selectRating": "សូមជ្រើសរើសការវាយតម្លៃ",
+            "writeReview": "សរសេរការវាយតម្លៃរបស់អ្នក",
+            "reviewPlaceholder": "ប្រាប់យើងអំពីបទពិសោធន៍របស់អ្នកជាមួយផលិតផលនេះ។ តើអ្នកចូលចិត្តអ្វី? តើអ្វីអាចកែលម្អបាន? សូមលម្អិត និងមានប្រយោជន៍!",
+            "characters": "តួអក្សរ",
+            "addMedia": "បន្ថែមរូបថត និង វីដេអូ",
+            "photos": "រូបថត",
+            "video": "វីដេអូ",
+            "uploadPhotos": "ចុចដើម្បីផ្ទុកឡើងរូបថត",
+            "uploadPhotosHint": "PNG, JPG ទំហំអតិបរមា 10MB (នៅសល់ {{count}} ស្លុត)",
+            "uploadVideo": "ចុចដើម្បីផ្ទុកឡើងវីដេអូ",
+            "uploadVideoHint": "MP4 ឬ MOV ទំហំអតិបរមា 50MB (នៅសល់ {{count}} ស្លុត)",
+            "back": "ត្រឡប់ក្រោយ",
+            "backToOrderDetails": "ត្រឡប់ក្រោយ",
+            "submit": "បញ្ជូន",
+            "submitting": "កំពុងបញ្ជូន...",
+            "empty": "មិនមានផលិតផលសម្រាប់វាយតម្លៃទេ។",
+            "closeAria": "បិទប្រអប់វាយតម្លៃ",
+            "removePhoto": "លុបរូបថត",
+            "removeVideo": "លុបវីដេអូ",
+            "rateStar": "វាយតម្លៃ {{count}} ផ្កាយ",
+            "rateStars": "វាយតម្លៃ {{count}} ផ្កាយ",
+            "filledStarAlt": "ផ្កាយពណ៌",
+            "emptyStarAlt": "ផ្កាយទទេ",
+            "uploadAlt": "ផ្ទុកឡើង",
+            "uploadVideoAlt": "ផ្ទុកឡើងវីដេអូ",
+            "errors": {
+                "emptyComment": "សូមបញ្ចូលមតិយោបល់សម្រាប់ការវាយតម្លៃនីមួយៗ មុននឹងបញ្ជូន។",
+                "submitFailed": "មិនអាចបញ្ជូនការវាយតម្លៃបាននៅពេលនេះទេ។",
+                "uploadImagesFailed": "មិនអាចផ្ទុកឡើងរូបថតបានទេ",
+                "uploadVideoFailed": "មិនអាចផ្ទុកឡើងវីដេអូបានទេ",
+                "invalidImageType": "ប្រភេទរូបថតមិនត្រឹមត្រូវ",
+                "imageTooLarge": "ទំហំរូបថតលើស 5MB",
+                "videoInvalidType": "អាចប្រើបានតែវីដេអូ MP4 ឬ MOV ប៉ុណ្ណោះ",
+                "videoTooLarge": "ទំហំវីដេអូលើស 50MB",
+                "uploadFailed": "ការផ្ទុកឡើងបរាជ័យ",
+                "uploadMissingId": "ការផ្ទុកឡើងមិនបានផ្តល់លេខសម្គាល់ឯកសារទេ"
+            }
+        },
+        "list": {
+            "viewMore": "មើលបន្ថែម",
+            "underConstruction": "កំពុងអភិវឌ្ឍ",
+            "empty": {
+                "title": "រកមិនឃើញការបញ្ជាទិញទេ។",
+                "imageAlt": "គ្មានលទ្ធផល"
+            }
+        },
+        "paymentMethods": {
+            "cod": "បង់ប្រាក់ពេលទទួល",
+            "emoney": "ប្រាក់អេឡិចត្រូនិក",
+            "khqr": "KHQR",
+            "bankTransfer": "ផ្ទេរប្រាក់ធនាគារ",
+            "card": "កាត"
+        },
+        "paymentStatuses": {
+            "awaitingPayment": "កំពុងរង់ចាំការបង់ប្រាក់",
+            "refunded": "បានសងប្រាក់វិញ",
+            "paymentFailed": "ការបង់ប្រាក់បរាជ័យ",
+            "paid": "បានបង់ប្រាក់",
+            "canceled": "បានលុបចោល"
+        },
+        "labels": {
+            "total": "សរុប"
+        },
+        "messages": {
+            "thankYouRating": "សូមអរគុណសម្រាប់ការវាយតម្លៃផលិតផល"
+        }
+    },
+    "featuredProducts": {
+        "title": "ផលិតផលពិសេស",
+        "viewAll": "មើលទាំងអស់",
+        "sold": "លក់ដាច់",
+        "bestDeals": "ការផ្តល់ជូនដ៏ល្អបំផុត",
+        "specialProducts": "ផលិតផលពិសេសប្រចាំថ្ងៃ",
+        "specialProductsSubtitle": "នៃថ្ងៃ",
+        "shopNow": "ទិញឥឡូវនេះ"
+    },
+    "auth": {
+        "signIn": "ចូលប្រើប្រាស់",
+        "logIn": "ចូល",
+        "signUp": "ចុះឈ្មោះ",
+        "email": "អ៊ីមែល",
+        "password": "ពាក្យសម្ងាត់",
+        "confirmPasswordLabel": "បញ្ជាក់ពាក្យសម្ងាត់",
+        "rememberMe": "ចងចាំខ្ញុំ",
+        "forgetPassword": "ភ្លេចពាក្យសម្ងាត់?",
+        "emailPlaceholder": "អាសយដ្ឋានអ៊ីមែល",
+        "emailAccountExists": "ទម្រង់អាសយដ្ឋានអ៊ីមែលមិនត្រឹមត្រូវ។",
+        "passwordPlaceholder": "ពាក្យសម្ងាត់",
+        "confirmPasswordPlaceholder": "បញ្ជាក់ពាក្យសម្ងាត់",
+        "continueWithProvider": "បន្តជាមួយ {{provider}}",
+        "conditions": "លក្ខខណ្ឌនៃការប្រើប្រាស់",
+        "privacy": "ការជូនដំណឹងអំពីឯកជនភាព",
+        "continueAgreement": "តាមរយៈការបន្ត អ្នកយល់ព្រមតាម",
+        "orContinueWith": "ឬបន្តជាមួយ",
+        "providers": {
+            "facebook": "Facebook",
+            "google": "Google",
+            "twitter": "Twitter",
+            "apple": "Apple"
+        },
+        "login": {
+            "headTitle": "ចូល",
+            "title": "ចូលទៅកាន់គណនីរបស់អ្នក",
+            "breadcrumb": "ចូល",
+            "rememberLabel": "ចងចាំខ្ញុំ",
+            "forgetPrompt": "ភ្លេចពាក្យសម្ងាត់?",
+            "submitting": "កំពុងចូល...",
+            "submit": "ចូល",
+            "invalidCredentials": "អ៊ីមែល ឬពាក្យសម្ងាត់មិនត្រឹមត្រូវ។ សូមព្យាយាមម្តងទៀត។",
+            "noAccount": "មិនទាន់មានគណនីមែនទេ?",
+            "registerNow": "ចុះឈ្មោះឥឡូវនេះ"
+        },
+        "register": {
+            "headTitle": "ចុះឈ្មោះ",
+            "title": "ចុះឈ្មោះគណនី",
+            "breadcrumb": "ចុះឈ្មោះ",
+            "fullName": "ឈ្មោះពេញ",
+            "fullNamePlaceholder": "ឈ្មោះពេញ",
+            "phoneOptional": "លេខទូរស័ព្ទ (ជម្រើស)",
+            "createPasswordPlaceholder": "ពាក្យសម្ងាត់",
+            "registerAs": "ចុះឈ្មោះជា",
+            "asCustomer": "ខ្ញុំគឺជាអតិថិជន",
+            "asVendor": "ខ្ញុំគឺជាអ្នកលក់",
+            "shopName": "ឈ្មោះហាង",
+            "shopNamePlaceholder": "ឈ្មោះហាង",
+            "shopUrl": "URL ហាង",
+            "shopPhone": "ទូរស័ព្ទហាង",
+            "shopPhonePlaceholder": "ទូរស័ព្ទហាង",
+            "agreePolicy": "ខ្ញុំយល់ព្រមតាម",
+            "termsPrivacy": "លក្ខខណ្ឌ និងគោលការណ៍ឯកជនភាព",
+            "submitting": "កំពុងបង្កើតគណនី...",
+            "submit": "ចុះឈ្មោះ",
+            "alreadyHaveAccount": "មានគណនីរួចហើយមែនទេ?",
+            "loginCta": "ចូល"
+        },
+        "forgotPassword": {
+            "headTitle": "ភ្លេចពាក្យសម្ងាត់",
+            "title": "ភ្លេចពាក្យសម្ងាត់",
+            "subtitle": "បាត់បង់ពាក្យសម្ងាត់មែនទេ? សូមបញ្ចូលលេខទូរស័ព្ទ ឬអាសយដ្ឋានអ៊ីមែលរបស់អ្នក។ អ្នកនឹងទទួលបានតំណភ្ជាប់ដើម្បីបង្កើតពាក្យសម្ងាត់ថ្មីតាមរយៈអ៊ីមែល។",
+            "breadcrumb": "ចូលប្រើប្រាស់",
+            "sendLink": "ផ្ញើតំណភ្ជាប់កំណត់ពាក្យសម្ងាត់ឡើងវិញ",
+            "sending": "កំពុងផ្ញើ...",
+            "backToLogin": "ត្រឡប់ទៅទំព័រចូលវិញ",
+            "status": {
+                "sent": "យើងបានផ្ញើតំណភ្ជាប់ដើម្បីកំណត់ពាក្យសម្ងាត់ឡើងវិញទៅកាន់អ៊ីមែលរបស់អ្នកហើយ!"
+            }
+        },
+        "resetPassword": {
+            "headTitle": "កំណត់ពាក្យសម្ងាត់ឡើងវិញ",
+            "title": "កំណត់ពាក្យសម្ងាត់ឡើងវិញ",
+            "subtitle": "បញ្ចូលពាក្យសម្ងាត់ថ្មីរបស់អ្នកខាងក្រោម ដើម្បីសុវត្ថិភាពគណនី Metmall របស់អ្នក។",
+            "submitting": "កំពុងធ្វើបច្ចុប្បន្នភាព...",
+            "submit": "កំណត់ពាក្យសម្ងាត់ឡើងវិញ"
+        },
+        "confirmPassword": {
+            "headTitle": "បញ្ជាក់ពាក្យសម្ងាត់",
+            "description": "នេះគឺជាតំបន់សុវត្ថិភាពនៃកម្មវិធី។ សូមបញ្ជាក់ពាក្យសម្ងាត់របស់អ្នកមុនពេលបន្ត។",
+            "submit": "បញ្ជាក់"
+        },
+        "verifyEmail": {
+            "headTitle": "ការផ្ទៀងផ្ទាត់អ៊ីមែល",
+            "description": "សូមអរគុណសម្រាប់ការចុះឈ្មោះ! មុនពេលចាប់ផ្តើម តើអ្នកអាចផ្ទៀងផ្ទាត់អាសយដ្ឋានអ៊ីមែលរបស់អ្នកដោយចុចលើតំណភ្ជាប់ដែលយើងទើបតែបានផ្ញើជូនមែនទេ? ប្រសិនបើអ្នកមិនបានទទួលអ៊ីមែលទេ យើងនឹងរីករាយផ្ញើជូនម្តងទៀត។",
+            "resent": "តំណភ្ជាប់ផ្ទៀងផ្ទាត់ថ្មីត្រូវបានផ្ញើទៅកាន់អាសយដ្ឋានអ៊ីមែលដែលអ្នកបានផ្តល់ឱ្យអំឡុងពេលចុះឈ្មោះ។",
+            "resend": "ផ្ញើអ៊ីមែលផ្ទៀងផ្ទាត់ម្តងទៀត",
+            "logout": "ចាកចេញ"
+        },
+        "accessibility": {
+            "showPassword": "បង្ហាញពាក្យសម្ងាត់",
+            "hidePassword": "លាក់ពាក្យសម្ងាត់"
+        }
+    },
+    "stores": {
+        "meta": {
+            "title": "ហាង Metmall",
+            "description": "ស្វែងរកពាណិជ្ជករដែលគួរឱ្យទុកចិត្តបំផុត និងហាងម៉ាកយីហោល្បីៗនៅលើ Metmall។"
+        },
+        "list": {
+            "heading": "ហាងទំនិញ",
+            "showingLabel": "បង្ហាញពី {{from}}-{{to}} ក្នុងចំណោម {{total}} ហាង",
+            "defaultSellerName": "អ្នកលក់ Metmall",
+            "defaultAddress": "មិនទាន់មានអាសយដ្ឋាន",
+            "visitStore": "ចូលទៅកាន់ហាង",
+            "searchPlaceholder": "ស្វែងរក",
+            "searchAria": "ស្វែងរក",
+            "emptyTitle": "រកមិនឃើញហាង",
+            "emptyDescription": "កែសម្រួលពាក្យគន្លឹះស្វែងរក ឬកំណត់តម្រងឡើងវិញ ដើម្បីស្វែងរកដៃគូ Metmall បន្ថែមទៀត។",
+            "clearSearch": "សម្អាតការស្វែងរក"
+        },
+        "detail": {
+            "reviewCountLabel": "({{count}} ការពិនិត្យឡើងវិញ)",
+            "title": "ព័ត៌មានលម្អិតអំពីហាង",
+            "productsTab": "បញ្ជីផលិតផល",
+            "aboutTab": "អំពីហាង"
+        }
+    }
+}

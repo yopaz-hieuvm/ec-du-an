@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebView Test</title>
+</head>
+<body>
+  <main>
+    <h1>WebView Test</h1>
+    <p>This page sends a notification count to the React Native WebView as soon as it loads.</p>
+  </main>
+  <script>
+    (function () {
+      const payload = { type: 'NOTI_COUNT', count: 10 };
+      window.ReactNativeWebView?.postMessage(JSON.stringify(payload));
+    })();
+  </script>
+</body>
+</html>
