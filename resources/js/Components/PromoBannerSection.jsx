@@ -29,6 +29,8 @@ const PromoBannerCard = ({ banner }) => (
                         src={banner.image}
                         alt={banner.title}
                         className="w-full rounded-2xl object-cover"
+                        loading="lazy"
+                        decoding="async"
                     />
                 </div>
             ) : null}

@@ -1,6 +1,6 @@
 import { Link } from "@inertiajs/react";
 import { useEffect, useRef, useState } from "react";
-import logo from "@/assets/logo-metmall.png";
+import logo from "@/assets/logo-metmall.webp";
 import noResultFoundImg from "@/assets/images/no-result-found.png";
 import searchIcon from "@/assets/icons/search-3.svg";
 import arrowRightRed from "@/assets/icons/arrow-right-red.svg";
@@ -170,7 +170,10 @@ export default function MobileHeaderBar({
                             <img
                                 src={logo}
                                 alt="Metmall"
+                                width="110"
+                                height="31"
                                 className="h-full w-full object-contain"
+                                decoding="async"
                             />
                         </span>
                     </Link>

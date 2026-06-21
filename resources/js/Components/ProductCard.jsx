@@ -55,6 +55,8 @@ export default function ProductCard({ product, className = "", renderFooter }) {
                         src={product.image}
                         alt={product.name}
                         className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                        loading="lazy"
+                        decoding="async"
                     />
 
                     <div className="pointer-events-none absolute inset-0 z-10 hidden flex-col items-end justify-start gap-2 p-2 opacity-0 transition duration-300 group-hover:pointer-events-auto group-hover:opacity-100 sm:flex sm:gap-3 sm:p-3">

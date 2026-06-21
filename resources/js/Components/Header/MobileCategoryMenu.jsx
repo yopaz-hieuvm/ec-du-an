@@ -4,7 +4,7 @@ import { Link } from "@inertiajs/react";
 import CloseButton from "@/assets/icons/close-button.svg";
 import { buildCategoryItems } from "@/utils/categoryMenu";
 import { useI18n } from "@/Contexts/I18nContext";
-import logo from "@/assets/logo-metmall.png";
+import logo from "@/assets/logo-metmall.webp";
 import CategoryMenuButton from "../Menu/CategoryMenuButton";
 import chevronDown from "@/assets/icons/chevron-down.svg";
 import CategoryListMobile from "../Menu/CategoryListMobile";
@@ -69,7 +69,10 @@ export default function MobileCategoryMenu({ open, onClose, categories, title })
                                             <img
                                                 src={logo}
                                                 alt="Metmall"
+                                                width="110"
+                                                height="31"
                                                 className="h-full w-full object-contain"
+                                                decoding="async"
                                             />
                                         </span>
                                     </DialogTitle>

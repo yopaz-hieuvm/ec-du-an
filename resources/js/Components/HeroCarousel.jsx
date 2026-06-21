@@ -223,6 +223,9 @@ export default function HeroCarousel({ banner }) {
                                             `Hero slide ${index + 1}`
                                         }
                                         className="h-full w-full object-cover"
+                                        loading={index === 0 ? "eager" : "lazy"}
+                                        decoding={index === 0 ? "sync" : "async"}
+                                        fetchPriority={index === 0 ? "high" : "low"}
                                     />
                                 </a>
                             </div>

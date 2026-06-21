@@ -1,4 +1,4 @@
-import logo from "@/assets/logo-metmall-2.png";
+import logo from "@/assets/logo-metmall.webp";
 import background from "@/assets/footer-background.png";
 import googlePlayImg from "@/assets/google-play.png";
 import appStoreImg from "@/assets/app-store.png";
@@ -138,7 +138,15 @@ function FooterContent({
                 <div className="space-y-6 lg:flex-[1.2]">
                     <div className="inline-flex items-center gap-2 rounded-[2.16px] lg:rounded-[10px]">
                         <span className="flex w-[130px] h-[37px] sm:w-[185px] sm:h-[52px] items-center justify-center">
-                            <img src={logo} alt="Metmall" />
+                            <img
+                                src={logo}
+                                alt="Metmall"
+                                width="185"
+                                height="52"
+                                className="h-full w-full object-contain"
+                                loading="lazy"
+                                decoding="async"
+                            />
                         </span>
                     </div>
 
