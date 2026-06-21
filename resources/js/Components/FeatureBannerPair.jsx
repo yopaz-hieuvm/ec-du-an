@@ -17,6 +17,7 @@ export default function FeatureBannerPair({ items = [] }) {
                             alt={item.alt}
                             className="h-full w-full object-cover rounded-xl transition duration-300 group-hover:scale-[1.02]"
                             loading="lazy"
+                            decoding="async"
                         />
                     </a>
                 ))}

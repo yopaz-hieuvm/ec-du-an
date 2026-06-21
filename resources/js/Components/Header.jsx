@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import question from "@/assets/icons/question.svg";
-import logo from "@/assets/logo-metmall.png";
+import logo from "@/assets/logo-metmall.webp";
 import notificationIcon from "@/assets/icons/notification.svg";
 import Search from "./Header/Search";
 import UserAuth from "./Header/UserAuth";
@@ -278,7 +278,14 @@ export default function Header({ user: providedUser, authLinks = {} }) {
                             aria-label="Metmall home"
                         >
                             <span className="flex w-[185px] h-[52px] items-center justify-center rounded-2xl">
-                                <img src={logo} alt="Metmall" />
+                                <img
+                                    src={logo}
+                                    alt="Metmall"
+                                    width="185"
+                                    height="52"
+                                    className="h-full w-full object-contain"
+                                    decoding="async"
+                                />
                             </span>
                         </Link>
 
