@@ -8,6 +8,7 @@
 
         @php
             $meta = $page["props"]["meta"] ?? null;
+            $lcpImageUrl = $page["props"]["heroBanner"]["items"][0]["image_url"] ?? null;
         @endphp
 
         @if ($meta)
@@ -23,12 +24,25 @@
             <meta name="twitter:image" content="{{ $meta["image"] ?? "" }}" />
         @endif
 
+        @if ($lcpImageUrl)
+            <link rel="preload" as="image" href="{{ $lcpImageUrl }}" fetchpriority="high" />
+        @endif
+
         <!-- Fonts -->
-        <link rel="preconnect" href="https://fonts.bunny.net" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
-            href="https://fonts.bunny.net/css?family=figtree:400,500,600&display=swap"
-            rel="stylesheet"
+            rel="preload"
+            as="style"
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+            onload="this.onload=null;this.rel='stylesheet'"
         />
+        <noscript>
+            <link
+                rel="stylesheet"
+                href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+            />
+        </noscript>
 
         <!-- Scripts -->
         @routes
